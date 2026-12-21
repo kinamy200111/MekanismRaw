@@ -1,0 +1,505 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create"
+	group: "0000000000020001"
+	icon: {
+		id: "create:cogwheel"
+	}
+	id: "0000000000020039"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create:andesite_alloy"
+			}
+			id: "000000000002003A"
+			rewards: [
+				{
+					id: "0000000000020211"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "0000000000020212"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "0000000000020213"
+				item: { count: 1, id: "create:andesite_alloy" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["000000000002003A"]
+			icon: {
+				id: "create:shaft"
+			}
+			id: "000000000002003B"
+			rewards: [
+				{
+					id: "0000000000020214"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "0000000000020215"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "0000000000020216"
+					item: { count: 1, id: "create:shaft" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "0000000000020217"
+					item: { count: 1, id: "create:cogwheel" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["000000000002003B"]
+			icon: {
+				id: "create:water_wheel"
+			}
+			id: "000000000002003C"
+			rewards: [
+				{
+					id: "0000000000020218"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "0000000000020219"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002021A"
+				item: { count: 1, id: "create:water_wheel" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["000000000002003A"]
+			icon: {
+				id: "create:andesite_casing"
+			}
+			id: "000000000002003D"
+			rewards: [
+				{
+					id: "000000000002021B"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "000000000002021C"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002021D"
+				item: { count: 1, id: "create:andesite_casing" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["000000000002003D"]
+			icon: {
+				id: "create:mechanical_press"
+			}
+			id: "000000000002003E"
+			rewards: [
+				{
+					id: "000000000002021E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "000000000002021F"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020220"
+				item: { count: 1, id: "create:mechanical_press" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["000000000002003E"]
+			icon: {
+				id: "create:depot"
+			}
+			id: "000000000002003F"
+			rewards: [
+				{
+					id: "0000000000020221"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "0000000000020222"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0000000000020223"
+					item: { count: 1, id: "create:depot" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "0000000000020224"
+					item: { count: 1, id: "create:andesite_tunnel" }
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["000000000002003A"]
+			icon: {
+				id: "create:brass_ingot"
+			}
+			id: "0000000000020040"
+			rewards: [
+				{
+					id: "0000000000020225"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0000000000020226"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "0000000000020227"
+				item: { count: 1, id: "create:brass_ingot" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0000000000020040"]
+			icon: {
+				id: "create:brass_casing"
+			}
+			id: "0000000000020041"
+			rewards: [
+				{
+					id: "0000000000020228"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "0000000000020229"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002022A"
+				item: { count: 1, id: "create:brass_casing" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["0000000000020041"]
+			icon: {
+				id: "create:electron_tube"
+			}
+			id: "0000000000020042"
+			rewards: [
+				{
+					id: "000000000002022B"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "000000000002022C"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "000000000002022D"
+				item: { count: 1, id: "create:electron_tube" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000020041"]
+			icon: {
+				id: "create:mechanical_mixer"
+			}
+			id: "0000000000020043"
+			rewards: [
+				{
+					id: "000000000002022E"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "000000000002022F"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020230"
+				item: { count: 1, id: "create:mechanical_mixer" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["0000000000020042"]
+			icon: {
+				id: "create:precision_mechanism"
+			}
+			id: "0000000000020044"
+			rewards: [
+				{
+					id: "0000000000020231"
+					type: "xp"
+					xp: 90
+				}
+				{
+					id: "0000000000020232"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "0000000000020233"
+				item: { count: 1, id: "create:precision_mechanism" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["000000000002003B"]
+			icon: {
+				id: "create:belt_connector"
+			}
+			id: "0000000000020045"
+			rewards: [
+				{
+					id: "0000000000020234"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "0000000000020235"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "0000000000020236"
+				item: { count: 1, id: "create:belt_connector" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["000000000002003F"]
+			icon: {
+				id: "create:brass_hand"
+			}
+			id: "0000000000020046"
+			rewards: [
+				{
+					id: "0000000000020237"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0000000000020238"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020239"
+				item: { count: 1, id: "create:brass_hand" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"0000000000020044"
+				"0000000000020046"
+			]
+			icon: {
+				id: "create:mechanical_crafter"
+			}
+			id: "0000000000020047"
+			rewards: [
+				{
+					id: "000000000002023A"
+					type: "xp"
+					xp: 105
+				}
+				{
+					id: "000000000002023B"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "000000000002023C"
+				item: { count: 1, id: "create:mechanical_crafter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0000000000020046"]
+			icon: {
+				id: "create:mechanical_drill"
+			}
+			id: "0000000000020048"
+			rewards: [
+				{
+					id: "000000000002023D"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "000000000002023E"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002023F"
+				item: { count: 1, id: "create:mechanical_drill" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000020044"]
+			icon: {
+				id: "create:track"
+			}
+			id: "0000000000020049"
+			rewards: [
+				{
+					id: "0000000000020240"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "0000000000020241"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "0000000000020242"
+				item: { count: 1, id: "create:track" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 7.5d
+		}
+	]
+}

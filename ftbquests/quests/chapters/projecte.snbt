@@ -1,0 +1,926 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "projecte"
+	group: "0000000000020004"
+	icon: {
+		id: "projecte:philosophers_stone"
+	}
+	id: "000000000002016D"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "projecte:philosophers_stone"
+			}
+			id: "000000000002016E"
+			rewards: [
+				{
+					id: "0000000000020571"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "0000000000020572"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020573"
+				item: { count: 1, id: "projecte:philosophers_stone" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["000000000002016E"]
+			icon: {
+				id: "projecte:transmutation_table"
+			}
+			id: "000000000002016F"
+			rewards: [
+				{
+					id: "0000000000020574"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0000000000020575"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020576"
+				item: { count: 1, id: "projecte:transmutation_table" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["000000000002016E"]
+			icon: {
+				id: "projecte:alchemical_coal"
+			}
+			id: "0000000000020170"
+			rewards: [
+				{
+					id: "0000000000020577"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "0000000000020578"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "0000000000020579"
+				item: { count: 1, id: "projecte:alchemical_coal" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0000000000020170"]
+			icon: {
+				id: "projecte:dark_matter"
+			}
+			id: "0000000000020171"
+			rewards: [
+				{
+					id: "000000000002057A"
+					type: "xp"
+					xp: 90
+				}
+				{
+					id: "000000000002057B"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "000000000002057C"
+				item: { count: 1, id: "projecte:dark_matter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000020170"]
+			icon: {
+				id: "projecte:collector_mk1"
+			}
+			id: "0000000000020172"
+			rewards: [
+				{
+					id: "000000000002057D"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "000000000002057E"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002057F"
+				item: { count: 1, id: "projecte:collector_mk1" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000020170"]
+			icon: {
+				id: "projecte:condenser_mk1"
+			}
+			id: "0000000000020173"
+			rewards: [
+				{
+					id: "0000000000020580"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "0000000000020581"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020582"
+				item: { count: 1, id: "projecte:condenser_mk1" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["000000000002016F"]
+			icon: {
+				id: "projecte:alchemical_chest"
+			}
+			id: "0000000000020174"
+			rewards: [
+				{
+					id: "0000000000020583"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0000000000020584"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020585"
+				item: { count: 1, id: "projecte:alchemical_chest" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000020171"]
+			icon: {
+				id: "projecte:klein_star_ein"
+			}
+			id: "0000000000020175"
+			rewards: [
+				{
+					id: "0000000000020586"
+					type: "xp"
+					xp: 90
+				}
+				{
+					id: "0000000000020587"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020588"
+				item: { count: 1, id: "projecte:klein_star_ein" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0000000000020171"]
+			icon: {
+				id: "projecte:repair_talisman"
+			}
+			id: "0000000000020176"
+			rewards: [
+				{
+					id: "0000000000020589"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "000000000002058A"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002058B"
+				item: { count: 1, id: "projecte:repair_talisman" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000020171"]
+			icon: {
+				id: "projecte:dm_pick"
+			}
+			id: "0000000000020177"
+			rewards: [
+				{
+					id: "000000000002058C"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "000000000002058D"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002058E"
+				item: { count: 1, id: "projecte:dm_pick" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0000000000020171"]
+			icon: {
+				id: "projecte:gem_helmet"
+			}
+			id: "0000000000020178"
+			rewards: [
+				{
+					id: "000000000002058F"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "0000000000020590"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0000000000020591"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0000000000020592"
+					item: { count: 1, id: "projecte:gem_helmet" }
+					type: "item"
+				}
+				{
+					id: "0000000000020593"
+					item: { count: 1, id: "projecte:gem_chestplate" }
+					type: "item"
+				}
+				{
+					id: "0000000000020594"
+					item: { count: 1, id: "projecte:gem_leggings" }
+					type: "item"
+				}
+				{
+					id: "0000000000020595"
+					item: { count: 1, id: "projecte:gem_boots" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"0000000000020177"
+				"0000000000020178"
+			]
+			icon: {
+				id: "projecte:red_matter"
+			}
+			id: "0000000000020179"
+			rewards: [
+				{
+					id: "0000000000020596"
+					type: "xp"
+					xp: 225
+				}
+				{
+					id: "0000000000020597"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0000000000020598"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "0000000000020599"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "000000000002059A"
+				item: { count: 1, id: "projecte:red_matter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["0000000000020179"]
+			icon: {
+				id: "projecte:rm_pick"
+			}
+			id: "000000000002017A"
+			rewards: [
+				{
+					id: "000000000002059B"
+					type: "xp"
+					xp: 180
+				}
+				{
+					id: "000000000002059C"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "000000000002059D"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002059E"
+				item: { count: 1, id: "projecte:rm_pick" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["0000000000020179"]
+			icon: {
+				id: "projecte:rm_sword"
+			}
+			id: "000000000002017B"
+			rewards: [
+				{
+					id: "000000000002059F"
+					type: "xp"
+					xp: 180
+				}
+				{
+					id: "00000000000205A0"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "00000000000205A1"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000205A2"
+				item: { count: 1, id: "projecte:rm_sword" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["0000000000020179"]
+			icon: {
+				id: "projecte:rm_helmet"
+			}
+			id: "000000000002017C"
+			rewards: [
+				{
+					id: "00000000000205A3"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "00000000000205A4"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "00000000000205A5"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "00000000000205A6"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "00000000000205A7"
+					item: { count: 1, id: "projecte:rm_helmet" }
+					type: "item"
+				}
+				{
+					id: "00000000000205A8"
+					item: { count: 1, id: "projecte:rm_chestplate" }
+					type: "item"
+				}
+				{
+					id: "00000000000205A9"
+					item: { count: 1, id: "projecte:rm_leggings" }
+					type: "item"
+				}
+				{
+					id: "00000000000205AA"
+					item: { count: 1, id: "projecte:rm_boots" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["0000000000020172"]
+			icon: {
+				id: "projecte:collector_mk2"
+			}
+			id: "000000000002017D"
+			rewards: [
+				{
+					id: "00000000000205AB"
+					type: "xp"
+					xp: 90
+				}
+				{
+					id: "00000000000205AC"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000205AD"
+				item: { count: 1, id: "projecte:collector_mk2" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["000000000002017D"]
+			icon: {
+				id: "projecte:collector_mk3"
+			}
+			id: "000000000002017E"
+			rewards: [
+				{
+					id: "00000000000205AE"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "00000000000205AF"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "00000000000205B0"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000205B1"
+				item: { count: 1, id: "projecte:collector_mk3" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000020173"]
+			icon: {
+				id: "projecte:condenser_mk2"
+			}
+			id: "000000000002017F"
+			rewards: [
+				{
+					id: "00000000000205B2"
+					type: "xp"
+					xp: 90
+				}
+				{
+					id: "00000000000205B3"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000205B4"
+				item: { count: 1, id: "projecte:condenser_mk2" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000020172"]
+			icon: {
+				id: "projecte:relay_mk1"
+			}
+			id: "0000000000020180"
+			rewards: [
+				{
+					id: "00000000000205B5"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 8
+					id: "00000000000205B6"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000205B7"
+				item: { count: 1, id: "projecte:relay_mk1" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["000000000002016F"]
+			icon: {
+				id: "projecte:transmutation_tablet"
+			}
+			id: "0000000000020181"
+			rewards: [
+				{
+					id: "00000000000205B8"
+					type: "xp"
+					xp: 90
+				}
+				{
+					id: "00000000000205B9"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000205BA"
+				item: { count: 1, id: "projecte:transmutation_tablet" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000020171"]
+			icon: {
+				id: "projecte:dm_sword"
+			}
+			id: "0000000000020182"
+			rewards: [
+				{
+					id: "00000000000205BB"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "00000000000205BC"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000205BD"
+				item: { count: 1, id: "projecte:dm_sword" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000020171"]
+			icon: {
+				id: "projecte:dm_chestplate"
+			}
+			id: "0000000000020183"
+			rewards: [
+				{
+					id: "00000000000205BE"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "00000000000205BF"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "00000000000205C0"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "00000000000205C1"
+					item: { count: 1, id: "projecte:dm_helmet" }
+					type: "item"
+				}
+				{
+					id: "00000000000205C2"
+					item: { count: 1, id: "projecte:dm_chestplate" }
+					type: "item"
+				}
+				{
+					id: "00000000000205C3"
+					item: { count: 1, id: "projecte:dm_leggings" }
+					type: "item"
+				}
+				{
+					id: "00000000000205C4"
+					item: { count: 1, id: "projecte:dm_boots" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000020171"]
+			icon: {
+				id: "projecte:swiftwolf_rending_gale"
+			}
+			id: "0000000000020184"
+			rewards: [
+				{
+					id: "00000000000205C5"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "00000000000205C6"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000205C7"
+				item: { count: 1, id: "projecte:swiftwolf_rending_gale" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000020171"]
+			icon: {
+				id: "projecte:black_hole_band"
+			}
+			id: "0000000000020185"
+			rewards: [
+				{
+					id: "00000000000205C8"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "00000000000205C9"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000205CA"
+				item: { count: 1, id: "projecte:black_hole_band" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000020179"]
+			icon: {
+				id: "projecte:watch_of_flowing_time"
+			}
+			id: "0000000000020186"
+			rewards: [
+				{
+					id: "00000000000205CB"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "00000000000205CC"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "00000000000205CD"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000205CE"
+				item: { count: 1, id: "projecte:watch_of_flowing_time" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"0000000000020175"
+				"0000000000020179"
+			]
+			icon: {
+				id: "projecte:klein_star_omega"
+			}
+			id: "0000000000020187"
+			rewards: [
+				{
+					id: "00000000000205CF"
+					type: "xp"
+					xp: 165
+				}
+				{
+					id: "00000000000205D0"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "00000000000205D1"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000205D2"
+				item: { count: 1, id: "projecte:klein_star_omega" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 10.0d
+		}
+	]
+}

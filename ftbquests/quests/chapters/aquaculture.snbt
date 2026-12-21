@@ -1,0 +1,908 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "aquaculture"
+	group: "0000000000020003"
+	icon: {
+		id: "aquaculture:iron_fishing_rod"
+	}
+	id: "0000000000020123"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:fishing_rod"
+			}
+			id: "0000000000020124"
+			rewards: [{
+				id: "00000000000204C8"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "00000000000204C9"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0000000000020124"]
+			icon: {
+				id: "aquaculture:iron_fishing_rod"
+			}
+			id: "0000000000020125"
+			rewards: [
+				{
+					id: "00000000000204CA"
+					type: "xp"
+					xp: 30
+				}
+				{
+					count: 4
+					id: "00000000000204CB"
+					item: {
+						count: 1
+						id: "aquaculture:worm"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000204CC"
+				item: { count: 1, id: "aquaculture:iron_fishing_rod" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0000000000020125"]
+			icon: {
+				id: "aquaculture:fishing_line"
+			}
+			id: "0000000000020126"
+			rewards: [{
+				id: "00000000000204CD"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				count: 2L
+				id: "00000000000204CE"
+				item: { count: 1, id: "aquaculture:fishing_line" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000020126"]
+			icon: {
+				id: "aquaculture:bobber"
+			}
+			id: "0000000000020127"
+			rewards: [{
+				id: "00000000000204CF"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				count: 2L
+				id: "00000000000204D0"
+				item: { count: 1, id: "aquaculture:bobber" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000020125"]
+			icon: {
+				id: "aquaculture:worm"
+			}
+			id: "0000000000020128"
+			rewards: [
+				{
+					id: "00000000000204D1"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 8
+					id: "00000000000204D2"
+					item: {
+						count: 1
+						id: "aquaculture:worm"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "00000000000204D3"
+				item: { count: 1, id: "aquaculture:worm" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000020128"]
+			icon: {
+				id: "aquaculture:worm_farm"
+			}
+			id: "0000000000020129"
+			rewards: [{
+				id: "00000000000204D4"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "00000000000204D5"
+				item: { count: 1, id: "aquaculture:worm_farm" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000020125"]
+			icon: {
+				id: "aquaculture:tackle_box"
+			}
+			id: "000000000002012A"
+			rewards: [{
+				id: "00000000000204D6"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "00000000000204D7"
+				item: { count: 1, id: "aquaculture:tackle_box" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000020125"]
+			icon: {
+				id: "aquaculture:iron_fillet_knife"
+			}
+			id: "000000000002012B"
+			rewards: [{
+				id: "00000000000204D8"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "00000000000204D9"
+				item: { count: 1, id: "aquaculture:iron_fillet_knife" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000020125"]
+			icon: {
+				id: "aquaculture:iron_hook"
+			}
+			id: "000000000002012C"
+			rewards: [{
+				id: "00000000000204DA"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "00000000000204DB"
+				item: { count: 1, id: "aquaculture:iron_hook" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["000000000002012B"]
+			icon: {
+				id: "aquaculture:fish_fillet_cooked"
+			}
+			id: "000000000002012D"
+			rewards: [
+				{
+					id: "00000000000204DC"
+					type: "xp"
+					xp: 25
+				}
+				{
+					count: 2
+					id: "00000000000204DD"
+					item: {
+						count: 1
+						id: "aquaculture:fish_fillet_cooked"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "00000000000204DE"
+				item: { count: 1, id: "aquaculture:fish_fillet_cooked" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["000000000002012D"]
+			icon: {
+				id: "aquaculture:tuna"
+			}
+			id: "000000000002012E"
+			rewards: [
+				{
+					id: "00000000000204DF"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 4
+					id: "00000000000204E0"
+					item: {
+						count: 1
+						id: "aquaculture:fish_fillet_cooked"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000204E1"
+				item: { count: 1, id: "aquaculture:tuna" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["000000000002013E"]
+			icon: {
+				id: "aquaculture:neptunium_ingot"
+			}
+			id: "000000000002012F"
+			rewards: [
+				{
+					id: "00000000000204E2"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 4
+					id: "00000000000204E3"
+					item: {
+						count: 1
+						id: "aquaculture:neptunium_nugget"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "00000000000204E4"
+				item: { count: 1, id: "aquaculture:neptunium_ingot" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"0000000000020133"
+				"000000000002012F"
+			]
+			icon: {
+				id: "aquaculture:neptunium_fishing_rod"
+			}
+			id: "0000000000020130"
+			rewards: [{
+				id: "00000000000204E5"
+				type: "xp"
+				xp: 65
+			}]
+			tasks: [{
+				id: "00000000000204E6"
+				item: { count: 1, id: "aquaculture:neptunium_fishing_rod" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["0000000000020130"]
+			icon: {
+				id: "aquaculture:neptunes_bounty"
+			}
+			id: "0000000000020131"
+			rewards: [
+				{
+					id: "00000000000204E7"
+					type: "xp"
+					xp: 110
+				}
+				{
+					id: "00000000000204E8"
+					item: {
+						count: 1
+						id: "aquaculture:treasure_chest"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000204E9"
+				item: { count: 1, id: "aquaculture:neptunes_bounty" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["0000000000020125"]
+			icon: {
+				id: "aquaculture:gold_fishing_rod"
+			}
+			id: "0000000000020132"
+			rewards: [{
+				id: "00000000000204EA"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "00000000000204EB"
+				item: { count: 1, id: "aquaculture:gold_fishing_rod" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000020132"]
+			icon: {
+				id: "aquaculture:diamond_fishing_rod"
+			}
+			id: "0000000000020133"
+			rewards: [{
+				id: "00000000000204EC"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "00000000000204ED"
+				item: { count: 1, id: "aquaculture:diamond_fishing_rod" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"0000000000020133"
+				"000000000002012C"
+			]
+			icon: {
+				id: "aquaculture:diamond_hook"
+			}
+			id: "0000000000020134"
+			rewards: [{
+				id: "00000000000204EE"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "00000000000204EF"
+				item: { count: 1, id: "aquaculture:diamond_hook" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["000000000002012C"]
+			icon: {
+				id: "aquaculture:light_hook"
+			}
+			id: "0000000000020135"
+			rewards: [{
+				id: "00000000000204F0"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "00000000000204F1"
+				item: { count: 1, id: "aquaculture:light_hook" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["000000000002012C"]
+			icon: {
+				id: "aquaculture:heavy_hook"
+			}
+			id: "0000000000020136"
+			rewards: [{
+				id: "00000000000204F2"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "00000000000204F3"
+				item: { count: 1, id: "aquaculture:heavy_hook" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["000000000002012C"]
+			icon: {
+				id: "aquaculture:double_hook"
+			}
+			id: "0000000000020137"
+			rewards: [{
+				id: "00000000000204F4"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "00000000000204F5"
+				item: { count: 1, id: "aquaculture:double_hook" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0000000000020137"]
+			icon: {
+				id: "aquaculture:nether_star_hook"
+			}
+			id: "0000000000020138"
+			rewards: [
+				{
+					id: "00000000000204F6"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "00000000000204F7"
+					item: {
+						count: 1
+						id: "aquaculture:nether_star_hook"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000204F8"
+				item: { count: 1, id: "aquaculture:nether_star_hook" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["0000000000020125"]
+			icon: {
+				id: "aquaculture:perch"
+			}
+			id: "0000000000020139"
+			rewards: [
+				{
+					id: "00000000000204F9"
+					type: "xp"
+					xp: 35
+				}
+				{
+					count: 4
+					id: "00000000000204FA"
+					item: {
+						count: 1
+						id: "aquaculture:fish_fillet_cooked"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000204FB"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000020139"]
+			icon: {
+				id: "aquaculture:piranha"
+			}
+			id: "000000000002013A"
+			rewards: [{
+				id: "00000000000204FC"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "00000000000204FD"
+				item: { count: 1, id: "aquaculture:piranha" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0000000000020139"]
+			icon: {
+				id: "aquaculture:jellyfish"
+			}
+			id: "000000000002013B"
+			rewards: [{
+				id: "00000000000204FE"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "00000000000204FF"
+				item: { count: 1, id: "aquaculture:jellyfish" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["000000000002012D"]
+			icon: {
+				id: "aquaculture:sushi"
+			}
+			id: "000000000002013C"
+			rewards: [
+				{
+					id: "0000000000020500"
+					type: "xp"
+					xp: 30
+				}
+				{
+					count: 2
+					id: "0000000000020501"
+					item: {
+						count: 1
+						id: "aquaculture:sushi"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "0000000000020502"
+				item: { count: 1, id: "aquaculture:sushi" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["000000000002012D"]
+			icon: {
+				id: "aquaculture:turtle_soup"
+			}
+			id: "000000000002013D"
+			rewards: [
+				{
+					id: "0000000000020503"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "0000000000020504"
+					item: {
+						count: 1
+						id: "aquaculture:turtle_soup"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020505"
+				item: { count: 1, id: "aquaculture:turtle_soup" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["0000000000020125"]
+			icon: {
+				id: "aquaculture:treasure_chest"
+			}
+			id: "000000000002013E"
+			rewards: [{
+				id: "0000000000020506"
+				type: "xp"
+				xp: 45
+			}]
+			tasks: [{
+				id: "0000000000020507"
+				item: { count: 1, id: "aquaculture:treasure_chest" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["000000000002013E"]
+			icon: {
+				id: "aquaculture:lockbox"
+			}
+			id: "000000000002013F"
+			rewards: [{
+				id: "0000000000020508"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "0000000000020509"
+				item: { count: 1, id: "aquaculture:lockbox" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["000000000002013E"]
+			icon: {
+				id: "aquaculture:message_in_a_bottle"
+			}
+			id: "0000000000020140"
+			rewards: [{
+				id: "000000000002050A"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "000000000002050B"
+				item: { count: 1, id: "aquaculture:message_in_a_bottle" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["000000000002013E"]
+			icon: {
+				id: "aquaculture:box"
+			}
+			id: "0000000000020141"
+			rewards: [{
+				id: "000000000002050C"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "000000000002050D"
+				item: { count: 1, id: "aquaculture:box" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["000000000002012F"]
+			icon: {
+				id: "aquaculture:neptunium_block"
+			}
+			id: "0000000000020142"
+			rewards: [{
+				id: "000000000002050E"
+				type: "xp"
+				xp: 65
+			}]
+			tasks: [{
+				id: "000000000002050F"
+				item: { count: 1, id: "aquaculture:neptunium_block" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["000000000002012F"]
+			icon: {
+				id: "aquaculture:neptunium_chestplate"
+			}
+			id: "0000000000020143"
+			rewards: [{
+				id: "0000000000020510"
+				type: "xp"
+				xp: 110
+			}]
+			tasks: [
+				{
+					id: "0000000000020511"
+					item: { count: 1, id: "aquaculture:neptunium_helmet" }
+					type: "item"
+				}
+				{
+					id: "0000000000020512"
+					item: { count: 1, id: "aquaculture:neptunium_chestplate" }
+					type: "item"
+				}
+				{
+					id: "0000000000020513"
+					item: { count: 1, id: "aquaculture:neptunium_leggings" }
+					type: "item"
+				}
+				{
+					id: "0000000000020514"
+					item: { count: 1, id: "aquaculture:neptunium_boots" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["000000000002012F"]
+			icon: {
+				id: "aquaculture:neptunium_sword"
+			}
+			id: "0000000000020144"
+			rewards: [{
+				id: "0000000000020515"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "0000000000020516"
+				item: { count: 1, id: "aquaculture:neptunium_sword" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["000000000002012F"]
+			icon: {
+				id: "aquaculture:neptunium_bow"
+			}
+			id: "0000000000020145"
+			rewards: [{
+				id: "0000000000020517"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "0000000000020518"
+				item: { count: 1, id: "aquaculture:neptunium_bow" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["000000000002012F"]
+			icon: {
+				id: "aquaculture:neptunium_pickaxe"
+			}
+			id: "0000000000020146"
+			rewards: [{
+				id: "0000000000020519"
+				type: "xp"
+				xp: 90
+			}]
+			tasks: [
+				{
+					id: "000000000002051A"
+					item: { count: 1, id: "aquaculture:neptunium_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "000000000002051B"
+					item: { count: 1, id: "aquaculture:neptunium_axe" }
+					type: "item"
+				}
+				{
+					id: "000000000002051C"
+					item: { count: 1, id: "aquaculture:neptunium_shovel" }
+					type: "item"
+				}
+				{
+					id: "000000000002051D"
+					item: { count: 1, id: "aquaculture:neptunium_hoe" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["0000000000020139"]
+			icon: {
+				id: "aquaculture:fish_bones"
+			}
+			id: "0000000000020147"
+			rewards: [{
+				id: "000000000002051E"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				count: 4L
+				id: "000000000002051F"
+				item: { count: 1, id: "aquaculture:fish_bones" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000020139"]
+			icon: {
+				id: "aquaculture:driftwood"
+			}
+			id: "0000000000020148"
+			rewards: [{
+				id: "0000000000020520"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				count: 4L
+				id: "0000000000020521"
+				item: { count: 1, id: "aquaculture:driftwood" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000020139"]
+			icon: {
+				id: "aquaculture:algae"
+			}
+			id: "0000000000020149"
+			rewards: [{
+				id: "0000000000020522"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				count: 4L
+				id: "0000000000020523"
+				item: { count: 1, id: "aquaculture:algae" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["0000000000020139"]
+			icon: {
+				id: "aquaculture:oak_fish_mount"
+			}
+			id: "000000000002014A"
+			rewards: [{
+				id: "0000000000020524"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "0000000000020525"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 10.0d
+		}
+	]
+}

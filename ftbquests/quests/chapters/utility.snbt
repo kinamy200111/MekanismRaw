@@ -1,0 +1,802 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "utility"
+	group: "0000000000020000"
+	icon: {
+		id: "travelersbackpack:standard"
+	}
+	id: "0000000000020013"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0000000000020034"]
+			icon: {
+				id: "travelersbackpack:standard"
+			}
+			id: "0000000000020014"
+			rewards: [{
+				id: "00000000000201BF"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "00000000000201C0"
+				item: { count: 1, id: "travelersbackpack:standard" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0000000000020014"]
+			icon: {
+				id: "travelersbackpack:crafting_upgrade"
+			}
+			id: "0000000000020015"
+			rewards: [
+				{
+					id: "00000000000201C1"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "00000000000201C2"
+					item: {
+						count: 1
+						id: "minecraft:crafting_table"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000201C3"
+				item: { count: 1, id: "travelersbackpack:crafting_upgrade" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000020014"]
+			icon: {
+				id: "travelersbackpack:iron"
+			}
+			id: "0000000000020016"
+			rewards: [{
+				id: "00000000000201C4"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "00000000000201C5"
+				item: { count: 1, id: "travelersbackpack:iron" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000020016"]
+			icon: {
+				id: "travelersbackpack:diamond"
+			}
+			id: "0000000000020017"
+			rewards: [{
+				id: "00000000000201C6"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "00000000000201C7"
+				item: { count: 1, id: "travelersbackpack:diamond" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000020014"]
+			icon: {
+				id: "travelersbackpack:iron_tier_upgrade"
+			}
+			id: "0000000000020018"
+			rewards: [{
+				id: "00000000000201C8"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "00000000000201C9"
+				item: { count: 1, id: "travelersbackpack:iron_tier_upgrade" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000020018"]
+			icon: {
+				id: "travelersbackpack:gold_tier_upgrade"
+			}
+			id: "0000000000020019"
+			rewards: [{
+				id: "00000000000201CA"
+				type: "xp"
+				xp: 45
+			}]
+			tasks: [{
+				id: "00000000000201CB"
+				item: { count: 1, id: "travelersbackpack:gold_tier_upgrade" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000020019"]
+			icon: {
+				id: "travelersbackpack:diamond_tier_upgrade"
+			}
+			id: "000000000002001A"
+			rewards: [{
+				id: "00000000000201CC"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				id: "00000000000201CD"
+				item: { count: 1, id: "travelersbackpack:diamond_tier_upgrade" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["000000000002001A"]
+			icon: {
+				id: "travelersbackpack:netherite_tier_upgrade"
+			}
+			id: "000000000002001B"
+			rewards: [
+				{
+					id: "00000000000201CE"
+					type: "xp"
+					xp: 90
+				}
+				{
+					count: 2
+					id: "00000000000201CF"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000201D0"
+				item: { count: 1, id: "travelersbackpack:netherite_tier_upgrade" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["0000000000020014"]
+			icon: {
+				id: "travelersbackpack:pickup_upgrade"
+			}
+			id: "000000000002001C"
+			rewards: [{
+				id: "00000000000201D1"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "00000000000201D2"
+				item: { count: 1, id: "travelersbackpack:pickup_upgrade" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["000000000002001C"]
+			icon: {
+				id: "travelersbackpack:magnet_upgrade"
+			}
+			id: "000000000002001D"
+			rewards: [{
+				id: "00000000000201D3"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "00000000000201D4"
+				item: { count: 1, id: "travelersbackpack:magnet_upgrade" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000020014"]
+			icon: {
+				id: "travelersbackpack:feeding_upgrade"
+			}
+			id: "000000000002001E"
+			rewards: [
+				{
+					id: "00000000000201D5"
+					type: "xp"
+					xp: 30
+				}
+				{
+					count: 8
+					id: "00000000000201D6"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000201D7"
+				item: { count: 1, id: "travelersbackpack:feeding_upgrade" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["0000000000020014"]
+			icon: {
+				id: "travelersbackpack:refill_upgrade"
+			}
+			id: "000000000002001F"
+			rewards: [{
+				id: "00000000000201D8"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "00000000000201D9"
+				item: { count: 1, id: "travelersbackpack:refill_upgrade" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["0000000000020014"]
+			icon: {
+				id: "travelersbackpack:tanks_upgrade"
+			}
+			id: "0000000000020020"
+			rewards: [{
+				id: "00000000000201DA"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "00000000000201DB"
+				item: { count: 1, id: "travelersbackpack:tanks_upgrade" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["0000000000020020"]
+			icon: {
+				id: "travelersbackpack:void_upgrade"
+			}
+			id: "0000000000020021"
+			rewards: [{
+				id: "00000000000201DC"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "00000000000201DD"
+				item: { count: 1, id: "travelersbackpack:void_upgrade" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["0000000000020014"]
+			icon: {
+				id: "travelersbackpack:furnace_upgrade"
+			}
+			id: "0000000000020022"
+			rewards: [{
+				id: "00000000000201DE"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "00000000000201DF"
+				item: { count: 1, id: "travelersbackpack:furnace_upgrade" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000020014"]
+			icon: {
+				id: "travelersbackpack:anvil_upgrade"
+			}
+			id: "0000000000020023"
+			rewards: [{
+				id: "00000000000201E0"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "00000000000201E1"
+				item: { count: 1, id: "travelersbackpack:anvil_upgrade" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0000000000020014"]
+			icon: {
+				id: "travelersbackpack:stonecutter_upgrade"
+			}
+			id: "0000000000020024"
+			rewards: [{
+				id: "00000000000201E2"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "00000000000201E3"
+				item: { count: 1, id: "travelersbackpack:stonecutter_upgrade" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["0000000000020014"]
+			icon: {
+				id: "travelersbackpack:lantern_upgrade"
+			}
+			id: "0000000000020025"
+			rewards: [{
+				id: "00000000000201E4"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "00000000000201E5"
+				item: { count: 1, id: "travelersbackpack:lantern_upgrade" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0000000000020025"]
+			icon: {
+				id: "travelersbackpack:jukebox_upgrade"
+			}
+			id: "0000000000020026"
+			rewards: [{
+				id: "00000000000201E6"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "00000000000201E7"
+				item: { count: 1, id: "travelersbackpack:jukebox_upgrade" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["0000000000020034"]
+			icon: {
+				id: "toughasnails:leather_water_canteen"
+			}
+			id: "0000000000020027"
+			rewards: [
+				{
+					id: "00000000000201E8"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 2
+					id: "00000000000201E9"
+					item: {
+						count: 1
+						id: "toughasnails:purified_water_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000201EA"
+				item: { count: 1, id: "toughasnails:leather_water_canteen" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0000000000020027"]
+			icon: {
+				id: "toughasnails:thermometer"
+			}
+			id: "0000000000020028"
+			rewards: [{
+				id: "00000000000201EB"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "00000000000201EC"
+				item: { count: 1, id: "toughasnails:thermometer" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000020027"]
+			icon: {
+				id: "toughasnails:rain_collector"
+			}
+			id: "0000000000020029"
+			rewards: [{
+				id: "00000000000201ED"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "00000000000201EE"
+				item: { count: 1, id: "toughasnails:rain_collector" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000020027"]
+			icon: {
+				id: "toughasnails:water_purifier"
+			}
+			id: "000000000002002A"
+			rewards: [{
+				id: "00000000000201EF"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "00000000000201F0"
+				item: { count: 1, id: "toughasnails:water_purifier" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["000000000002002A"]
+			icon: {
+				id: "toughasnails:purified_water_bottle"
+			}
+			id: "000000000002002B"
+			rewards: [{
+				id: "00000000000201F1"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "00000000000201F2"
+				item: { count: 1, id: "toughasnails:purified_water_bottle" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["000000000002002B"]
+			icon: {
+				id: "toughasnails:leather_purified_water_canteen"
+			}
+			id: "000000000002002C"
+			rewards: [{
+				id: "00000000000201F3"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "00000000000201F4"
+				item: { count: 1, id: "toughasnails:leather_purified_water_canteen" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["000000000002002E"]
+			icon: {
+				id: "toughasnails:thermoregulator"
+			}
+			id: "000000000002002D"
+			rewards: [{
+				id: "00000000000201F5"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "00000000000201F6"
+				item: { count: 1, id: "toughasnails:thermoregulator" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0000000000020028"]
+			icon: {
+				id: "toughasnails:temperature_gauge"
+			}
+			id: "000000000002002E"
+			rewards: [{
+				id: "00000000000201F7"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "00000000000201F8"
+				item: { count: 1, id: "toughasnails:temperature_gauge" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000020034"]
+			icon: {
+				id: "waystones:warp_stone"
+			}
+			id: "000000000002002F"
+			rewards: [{
+				id: "00000000000201F9"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "00000000000201FA"
+				item: { count: 1, id: "waystones:warp_stone" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["000000000002002F"]
+			icon: {
+				id: "waystones:return_scroll"
+			}
+			id: "0000000000020030"
+			rewards: [{
+				id: "00000000000201FB"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "00000000000201FC"
+				item: { count: 1, id: "waystones:return_scroll" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000020034"]
+			icon: {
+				id: "ironchest:iron_chest"
+			}
+			id: "0000000000020031"
+			rewards: [{
+				id: "00000000000201FD"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "00000000000201FE"
+				item: { count: 1, id: "ironchest:iron_chest" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0000000000020035"]
+			icon: {
+				id: "ironchest:diamond_chest"
+			}
+			id: "0000000000020032"
+			rewards: [{
+				id: "00000000000201FF"
+				type: "xp"
+				xp: 45
+			}]
+			tasks: [{
+				id: "0000000000020200"
+				item: { count: 1, id: "ironchest:diamond_chest" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000020034"]
+			icon: {
+				id: "constructionstick:iron_stick"
+			}
+			id: "0000000000020033"
+			rewards: [{
+				id: "0000000000020201"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "0000000000020202"
+				item: { count: 1, id: "constructionstick:iron_stick" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "minecraft:grass_block"
+			}
+			id: "0000000000020034"
+			rewards: [{
+				id: "0000000000020203"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "0000000000020204"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0000000000020031"]
+			icon: {
+				id: "ironchest:gold_chest"
+			}
+			id: "0000000000020035"
+			rewards: [
+				{
+					id: "0000000000020205"
+					type: "xp"
+					xp: 45
+				}
+				{
+					count: 4
+					id: "0000000000020206"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020207"
+				item: { count: 1, id: "ironchest:gold_chest" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000020032"]
+			icon: {
+				id: "ironchest:obsidian_chest"
+			}
+			id: "0000000000020036"
+			rewards: [
+				{
+					id: "0000000000020208"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 2
+					id: "0000000000020209"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002020A"
+				item: { count: 1, id: "ironchest:obsidian_chest" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["000000000002002F"]
+			icon: {
+				id: "waystones:warp_plate"
+			}
+			id: "0000000000020037"
+			rewards: [
+				{
+					id: "000000000002020B"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 2
+					id: "000000000002020C"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002020D"
+				item: { count: 1, id: "waystones:warp_plate" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000020033"]
+			icon: {
+				id: "constructionstick:diamond_stick"
+			}
+			id: "0000000000020038"
+			rewards: [
+				{
+					id: "000000000002020E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "000000000002020F"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020210"
+				item: { count: 1, id: "constructionstick:diamond_stick" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.0d
+		}
+	]
+}

@@ -1,0 +1,803 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tinkers"
+	group: "0000000000020001"
+	icon: {
+		id: "tconstruct:seared_brick"
+	}
+	id: "0000000000020096"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "tconstruct:grout"
+			}
+			id: "0000000000020097"
+			rewards: [
+				{
+					id: "0000000000020320"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "0000000000020321"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "0000000000020322"
+				item: { count: 1, id: "tconstruct:grout" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0000000000020097"]
+			icon: {
+				id: "tconstruct:seared_brick"
+			}
+			id: "0000000000020098"
+			rewards: [
+				{
+					id: "0000000000020323"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "0000000000020324"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "0000000000020325"
+				item: { count: 1, id: "tconstruct:seared_brick" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0000000000020098"]
+			icon: {
+				id: "tconstruct:seared_melter"
+			}
+			id: "0000000000020099"
+			rewards: [
+				{
+					id: "0000000000020326"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "0000000000020327"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020328"
+				item: { count: 1, id: "tconstruct:seared_melter" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000020098"]
+			icon: {
+				id: "tconstruct:smeltery_controller"
+			}
+			id: "000000000002009A"
+			rewards: [
+				{
+					id: "0000000000020329"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "000000000002032A"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002032B"
+				item: { count: 1, id: "tconstruct:smeltery_controller" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["000000000002009A"]
+			icon: {
+				id: "tconstruct:seared_table"
+			}
+			id: "000000000002009B"
+			rewards: [
+				{
+					id: "000000000002032C"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "000000000002032D"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002032E"
+				item: { count: 1, id: "tconstruct:seared_table" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["000000000002009B"]
+			icon: {
+				id: "tconstruct:seared_faucet"
+			}
+			id: "000000000002009C"
+			rewards: [
+				{
+					id: "000000000002032F"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "0000000000020330"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0000000000020331"
+					item: { count: 1, id: "tconstruct:seared_faucet" }
+					type: "item"
+				}
+				{
+					id: "0000000000020332"
+					item: { count: 1, id: "tconstruct:seared_basin" }
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0000000000020098"]
+			icon: {
+				id: "tconstruct:tinker_station"
+			}
+			id: "000000000002009D"
+			rewards: [
+				{
+					id: "0000000000020333"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "0000000000020334"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020335"
+				item: { count: 1, id: "tconstruct:tinker_station" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["000000000002009D"]
+			icon: {
+				id: "tconstruct:part_builder"
+			}
+			id: "000000000002009E"
+			rewards: [
+				{
+					id: "0000000000020336"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "0000000000020337"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020338"
+				item: { count: 1, id: "tconstruct:part_builder" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["000000000002009D"]
+			icon: {
+				id: "tconstruct:sky_slime_ball"
+			}
+			id: "000000000002009F"
+			rewards: [
+				{
+					id: "0000000000020339"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "000000000002033A"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "000000000002033B"
+				item: { count: 1, id: "tconstruct:sky_slime_ball" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0000000000020099"]
+			icon: {
+				id: "tconstruct:cobalt_ingot"
+			}
+			id: "00000000000200A0"
+			rewards: [
+				{
+					id: "000000000002033C"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "000000000002033D"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "000000000002033E"
+				item: { count: 1, id: "tconstruct:cobalt_ingot" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["00000000000200A0"]
+			icon: {
+				id: "tconstruct:manyullyn_ingot"
+			}
+			id: "00000000000200A1"
+			rewards: [
+				{
+					id: "000000000002033F"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "0000000000020340"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0000000000020341"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020342"
+				item: { count: 1, id: "tconstruct:manyullyn_ingot" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["000000000002009E"]
+			icon: {
+				id: "tconstruct:encyclopedia"
+			}
+			id: "00000000000200A2"
+			rewards: [
+				{
+					id: "0000000000020343"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "0000000000020344"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020345"
+				item: { count: 1, id: "tconstruct:encyclopedia" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0000000000020098"]
+			icon: {
+				id: "tconstruct:scorched_brick"
+			}
+			id: "00000000000200A3"
+			rewards: [
+				{
+					id: "0000000000020346"
+					type: "xp"
+					xp: 45
+				}
+				{
+					count: 8
+					id: "0000000000020347"
+					item: {
+						count: 1
+						id: "tconstruct:scorched_brick"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "0000000000020348"
+				item: { count: 1, id: "tconstruct:scorched_brick" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["00000000000200A3"]
+			icon: {
+				id: "tconstruct:scorched_alloyer"
+			}
+			id: "00000000000200A4"
+			rewards: [
+				{
+					id: "0000000000020349"
+					type: "xp"
+					xp: 75
+				}
+				{
+					count: 4
+					id: "000000000002034A"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002034B"
+				item: { count: 1, id: "tconstruct:scorched_alloyer" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["00000000000200A4"]
+			icon: {
+				id: "tconstruct:scorched_table"
+			}
+			id: "00000000000200A5"
+			rewards: [
+				{
+					id: "000000000002034C"
+					type: "xp"
+					xp: 70
+				}
+				{
+					count: 8
+					id: "000000000002034D"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002034E"
+				item: { count: 1, id: "tconstruct:scorched_table" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["00000000000200A0"]
+			icon: {
+				id: "tconstruct:slimesteel_ingot"
+			}
+			id: "00000000000200A6"
+			rewards: [
+				{
+					id: "000000000002034F"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 2
+					id: "0000000000020350"
+					item: {
+						count: 1
+						id: "tconstruct:slimesteel_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "0000000000020351"
+				item: { count: 1, id: "tconstruct:slimesteel_ingot" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["00000000000200A0"]
+			icon: {
+				id: "tconstruct:pig_iron_ingot"
+			}
+			id: "00000000000200A7"
+			rewards: [
+				{
+					id: "0000000000020352"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 2
+					id: "0000000000020353"
+					item: {
+						count: 1
+						id: "tconstruct:pig_iron_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "0000000000020354"
+				item: { count: 1, id: "tconstruct:pig_iron_ingot" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["00000000000200A0"]
+			icon: {
+				id: "tconstruct:rose_gold_ingot"
+			}
+			id: "00000000000200A8"
+			rewards: [
+				{
+					id: "0000000000020355"
+					type: "xp"
+					xp: 75
+				}
+				{
+					count: 2
+					id: "0000000000020356"
+					item: {
+						count: 1
+						id: "tconstruct:rose_gold_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "0000000000020357"
+				item: { count: 1, id: "tconstruct:rose_gold_ingot" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"00000000000200A6"
+				"00000000000200A7"
+				"00000000000200A8"
+			]
+			icon: {
+				id: "tconstruct:queens_slime_ingot"
+			}
+			id: "00000000000200A9"
+			rewards: [
+				{
+					id: "0000000000020358"
+					type: "xp"
+					xp: 120
+				}
+				{
+					count: 2
+					id: "0000000000020359"
+					item: {
+						count: 1
+						id: "tconstruct:queens_slime_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "000000000002035A"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "000000000002035B"
+				item: { count: 1, id: "tconstruct:queens_slime_ingot" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["00000000000200A1"]
+			icon: {
+				id: "tconstruct:tinkers_anvil"
+			}
+			id: "00000000000200AA"
+			rewards: [
+				{
+					id: "000000000002035C"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "000000000002035D"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "000000000002035E"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002035F"
+				item: { count: 1, id: "tconstruct:tinkers_anvil" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["00000000000200AA"]
+			icon: {
+				id: "tconstruct:modifier_worktable"
+			}
+			id: "00000000000200AB"
+			rewards: [
+				{
+					id: "0000000000020360"
+					type: "xp"
+					xp: 110
+				}
+				{
+					count: 2
+					id: "0000000000020361"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020362"
+				item: { count: 1, id: "tconstruct:modifier_worktable" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["000000000002009E"]
+			icon: {
+				id: "tconstruct:pickaxe"
+			}
+			id: "00000000000200AC"
+			rewards: [
+				{
+					id: "0000000000020363"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "0000000000020364"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020365"
+				item: { count: 1, id: "tconstruct:pickaxe" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["000000000002009F"]
+			icon: {
+				id: "tconstruct:slime_boots"
+			}
+			id: "00000000000200AD"
+			rewards: [
+				{
+					id: "0000000000020366"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "0000000000020367"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020368"
+				item: { count: 1, id: "tconstruct:slime_boots" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["000000000002009F"]
+			icon: {
+				id: "tconstruct:slime_helmet"
+			}
+			id: "00000000000200AE"
+			rewards: [
+				{
+					id: "0000000000020369"
+					type: "xp"
+					xp: 90
+				}
+				{
+					id: "000000000002036A"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002036B"
+				item: { count: 1, id: "tconstruct:slime_helmet" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["00000000000200AD"]
+			icon: {
+				id: "tconstruct:slime_wings"
+			}
+			id: "00000000000200AF"
+			rewards: [
+				{
+					id: "000000000002036C"
+					type: "xp"
+					xp: 140
+				}
+				{
+					id: "000000000002036D"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "000000000002036E"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002036F"
+				item: { count: 1, id: "tconstruct:slime_wings" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 12.0d
+		}
+	]
+}

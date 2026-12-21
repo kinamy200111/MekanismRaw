@@ -1,0 +1,897 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "botania"
+	group: "0000000000020002"
+	icon: {
+		id: "botania:lexicon"
+	}
+	id: "00000000000200F4"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "botania:lexicon"
+			}
+			id: "00000000000200F5"
+			rewards: [
+				{
+					id: "000000000002041F"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "0000000000020420"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020421"
+				item: { count: 1, id: "botania:lexicon" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["00000000000200F5"]
+			icon: {
+				id: "botania:pure_daisy"
+			}
+			id: "00000000000200F6"
+			rewards: [
+				{
+					id: "0000000000020422"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "0000000000020423"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020424"
+				item: { count: 1, id: "botania:pure_daisy" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["00000000000200F6"]
+			icon: {
+				id: "botania:white_petal"
+			}
+			id: "00000000000200F7"
+			rewards: [
+				{
+					id: "0000000000020425"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "0000000000020426"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "0000000000020427"
+				item: { count: 1, id: "botania:white_petal" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["00000000000200F7"]
+			icon: {
+				id: "botania:apothecary_default"
+			}
+			id: "00000000000200F8"
+			rewards: [
+				{
+					id: "0000000000020428"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "0000000000020429"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002042A"
+				item: { count: 1, id: "botania:apothecary_default" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["00000000000200F5"]
+			icon: {
+				id: "botania:mana_pool"
+			}
+			id: "00000000000200F9"
+			rewards: [
+				{
+					id: "000000000002042B"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "000000000002042C"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002042D"
+				item: { count: 1, id: "botania:mana_pool" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["00000000000200F9"]
+			icon: {
+				id: "botania:mana_spreader"
+			}
+			id: "00000000000200FA"
+			rewards: [
+				{
+					id: "000000000002042E"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "000000000002042F"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020430"
+				item: { count: 1, id: "botania:mana_spreader" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["00000000000200FA"]
+			icon: {
+				id: "botania:manasteel_ingot"
+			}
+			id: "00000000000200FB"
+			rewards: [
+				{
+					id: "0000000000020431"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0000000000020432"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "0000000000020433"
+				item: { count: 1, id: "botania:manasteel_ingot" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["00000000000200FA"]
+			icon: {
+				id: "botania:runic_altar"
+			}
+			id: "00000000000200FC"
+			rewards: [
+				{
+					id: "0000000000020434"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "0000000000020435"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020436"
+				item: { count: 1, id: "botania:runic_altar" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["00000000000200FB"]
+			icon: {
+				id: "botania:mana_diamond"
+			}
+			id: "00000000000200FD"
+			rewards: [
+				{
+					id: "0000000000020437"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "0000000000020438"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020439"
+				item: { count: 1, id: "botania:mana_diamond" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"00000000000200FF"
+				"00000000000200FD"
+			]
+			icon: {
+				id: "botania:terrasteel_ingot"
+			}
+			id: "00000000000200FE"
+			rewards: [
+				{
+					id: "000000000002043A"
+					type: "xp"
+					xp: 90
+				}
+				{
+					id: "000000000002043B"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002043C"
+				item: { count: 1, id: "botania:terrasteel_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"00000000000200FB"
+				"0000000000020105"
+			]
+			icon: {
+				id: "botania:terra_plate"
+			}
+			id: "00000000000200FF"
+			rewards: [
+				{
+					id: "000000000002043D"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "000000000002043E"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002043F"
+				item: { count: 1, id: "botania:terra_plate" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["00000000000200F7"]
+			icon: {
+				id: "botania:travel_belt"
+			}
+			id: "0000000000020100"
+			rewards: [
+				{
+					id: "0000000000020440"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0000000000020441"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020442"
+				item: { count: 1, id: "botania:travel_belt" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000020100"]
+			icon: {
+				id: "botania:flight_tiara"
+			}
+			id: "0000000000020101"
+			rewards: [
+				{
+					id: "0000000000020443"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "0000000000020444"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020445"
+				item: { count: 1, id: "botania:flight_tiara" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"0000000000020106"
+				"00000000000200FD"
+			]
+			icon: {
+				id: "botania:odin_ring"
+			}
+			id: "0000000000020102"
+			rewards: [
+				{
+					id: "0000000000020446"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "0000000000020447"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0000000000020448"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020449"
+				item: { count: 1, id: "botania:odin_ring" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["000000000002010B"]
+			icon: {
+				id: "botania:gaia_ingot"
+			}
+			id: "0000000000020103"
+			rewards: [
+				{
+					id: "000000000002044A"
+					type: "xp"
+					xp: 225
+				}
+				{
+					count: 4
+					id: "000000000002044B"
+					item: {
+						count: 1
+						id: "botania:gaia_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "000000000002044C"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "000000000002044D"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "botania:doppleganger"
+				id: "000000000002044E"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["00000000000200F9"]
+			icon: {
+				id: "botania:endoflame"
+			}
+			id: "0000000000020104"
+			rewards: [
+				{
+					id: "000000000002044F"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "0000000000020450"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020451"
+				item: { count: 1, id: "botania:endoflame" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["00000000000200F9"]
+			icon: {
+				id: "botania:mana_pearl"
+			}
+			id: "0000000000020105"
+			rewards: [
+				{
+					id: "0000000000020452"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "0000000000020453"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020454"
+				item: { count: 1, id: "botania:mana_pearl" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["00000000000200FC"]
+			icon: {
+				id: "botania:rune_water"
+			}
+			id: "0000000000020106"
+			rewards: [
+				{
+					id: "0000000000020455"
+					type: "xp"
+					xp: 135
+				}
+				{
+					id: "0000000000020456"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0000000000020457"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0000000000020458"
+					item: { count: 1, id: "botania:rune_water" }
+					type: "item"
+				}
+				{
+					id: "0000000000020459"
+					item: { count: 1, id: "botania:rune_fire" }
+					type: "item"
+				}
+				{
+					id: "000000000002045A"
+					item: { count: 1, id: "botania:rune_earth" }
+					type: "item"
+				}
+				{
+					id: "000000000002045B"
+					item: { count: 1, id: "botania:rune_air" }
+					type: "item"
+				}
+				{
+					id: "000000000002045C"
+					item: { count: 1, id: "botania:rune_mana" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["00000000000200F7"]
+			icon: {
+				id: "botania:dreamwood_twig"
+			}
+			id: "0000000000020107"
+			rewards: [
+				{
+					id: "000000000002045D"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 8
+					id: "000000000002045E"
+					item: {
+						count: 1
+						id: "minecraft:oak_log"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "000000000002045F"
+				item: { count: 1, id: "botania:dreamwood_twig" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["00000000000200F8"]
+			icon: {
+				id: "botania:brewery"
+			}
+			id: "0000000000020108"
+			rewards: [
+				{
+					id: "0000000000020460"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "0000000000020461"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020462"
+				item: { count: 1, id: "botania:brewery" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"00000000000200FE"
+				"0000000000020107"
+			]
+			icon: {
+				id: "botania:alfheim_portal"
+			}
+			id: "0000000000020109"
+			rewards: [
+				{
+					id: "0000000000020463"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "0000000000020464"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0000000000020465"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020466"
+				item: { count: 1, id: "botania:alfheim_portal" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["0000000000020105"]
+			icon: {
+				id: "botania:mana_tablet"
+			}
+			id: "000000000002010A"
+			rewards: [
+				{
+					id: "0000000000020467"
+					type: "xp"
+					xp: 105
+				}
+				{
+					id: "0000000000020468"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020469"
+				item: { count: 1, id: "botania:mana_tablet" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["00000000000200FE"]
+			icon: {
+				id: "botania:gaia_pylon"
+			}
+			id: "000000000002010B"
+			rewards: [
+				{
+					id: "000000000002046A"
+					type: "xp"
+					xp: 135
+				}
+				{
+					id: "000000000002046B"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "000000000002046C"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002046D"
+				item: { count: 1, id: "botania:gaia_pylon" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 14.0d
+		}
+		{
+			dependencies: [
+				"0000000000020106"
+				"00000000000200FD"
+			]
+			icon: {
+				id: "botania:aesir_ring"
+			}
+			id: "000000000002010C"
+			rewards: [
+				{
+					id: "000000000002046E"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "000000000002046F"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0000000000020470"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020471"
+				item: { count: 1, id: "botania:aesir_ring" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"0000000000020106"
+				"00000000000200FD"
+			]
+			icon: {
+				id: "botania:thor_ring"
+			}
+			id: "000000000002010D"
+			rewards: [
+				{
+					id: "0000000000020472"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "0000000000020473"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0000000000020474"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020475"
+				item: { count: 1, id: "botania:thor_ring" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"0000000000020106"
+				"00000000000200FD"
+			]
+			icon: {
+				id: "botania:loki_ring"
+			}
+			id: "000000000002010E"
+			rewards: [
+				{
+					id: "0000000000020476"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "0000000000020477"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0000000000020478"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020479"
+				item: { count: 1, id: "botania:loki_ring" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 8.0d
+		}
+	]
+}

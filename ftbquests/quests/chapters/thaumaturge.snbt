@@ -1,0 +1,1232 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "thaumaturge"
+	group: "0000000000020002"
+	icon: {
+		id: "thaumaturge:thaumonomicon"
+	}
+	id: "00000000000200B0"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "thaumaturge:thaumonomicon"
+			}
+			id: "00000000000200B1"
+			rewards: [{
+				id: "0000000000020370"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "0000000000020371"
+				item: { count: 1, id: "thaumaturge:thaumonomicon" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["00000000000200B1"]
+			icon: {
+				id: "thaumaturge:thaumometer"
+			}
+			id: "00000000000200B2"
+			rewards: [{
+				id: "0000000000020372"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "0000000000020373"
+				item: { count: 1, id: "thaumaturge:thaumometer" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["00000000000200B2"]
+			icon: {
+				id: "thaumaturge:wand"
+			}
+			id: "00000000000200B3"
+			rewards: [{
+				id: "0000000000020374"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "0000000000020375"
+				item: { count: 1, id: "thaumaturge:wand" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["00000000000200B1"]
+			icon: {
+				id: "thaumaturge:research_table"
+			}
+			id: "00000000000200B4"
+			rewards: [{
+				id: "0000000000020376"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "0000000000020377"
+				item: { count: 1, id: "thaumaturge:research_table" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["00000000000200B3"]
+			icon: {
+				id: "thaumaturge:arcane_workbench"
+			}
+			id: "00000000000200B5"
+			rewards: [{
+				id: "0000000000020378"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "0000000000020379"
+				item: { count: 1, id: "thaumaturge:arcane_workbench" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["00000000000200B5"]
+			icon: {
+				id: "thaumaturge:crucible"
+			}
+			id: "00000000000200B6"
+			rewards: [{
+				id: "000000000002037A"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "000000000002037B"
+				item: { count: 1, id: "thaumaturge:crucible" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["00000000000200B5"]
+			icon: {
+				id: "thaumaturge:jar_normal"
+			}
+			id: "00000000000200B7"
+			rewards: [{
+				id: "000000000002037C"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				count: 2L
+				id: "000000000002037D"
+				item: { count: 1, id: "thaumaturge:jar_normal" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["00000000000200B2"]
+			icon: {
+				id: "thaumaturge:goggles_revealing"
+			}
+			id: "00000000000200B8"
+			rewards: [{
+				id: "000000000002037E"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "000000000002037F"
+				item: { count: 1, id: "thaumaturge:goggles_revealing" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["00000000000200B7"]
+			icon: {
+				id: "thaumaturge:alembic"
+			}
+			id: "00000000000200B9"
+			rewards: [{
+				id: "0000000000020380"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "0000000000020381"
+				item: { count: 1, id: "thaumaturge:alembic" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["00000000000200B4"]
+			icon: {
+				id: "thaumaturge:infusion_matrix"
+			}
+			id: "00000000000200BA"
+			rewards: [{
+				id: "0000000000020382"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				id: "0000000000020383"
+				item: { count: 1, id: "thaumaturge:infusion_matrix" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["00000000000200BA"]
+			icon: {
+				id: "thaumaturge:ingot_thaumium"
+			}
+			id: "00000000000200BB"
+			rewards: [
+				{
+					id: "0000000000020384"
+					type: "xp"
+					xp: 55
+				}
+				{
+					count: 2
+					id: "0000000000020385"
+					item: {
+						count: 1
+						id: "thaumaturge:ingot_thaumium"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "0000000000020386"
+				item: { count: 1, id: "thaumaturge:ingot_thaumium" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["00000000000200BB"]
+			icon: {
+				id: "thaumaturge:ingot_void"
+			}
+			id: "00000000000200BC"
+			rewards: [
+				{
+					id: "0000000000020387"
+					type: "xp"
+					xp: 90
+				}
+				{
+					id: "0000000000020388"
+					item: {
+						count: 1
+						id: "thaumaturge:ingot_void"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020389"
+				item: { count: 1, id: "thaumaturge:ingot_void" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["00000000000200B5"]
+			icon: {
+				id: "thaumaturge:crimson_blade"
+			}
+			id: "00000000000200BD"
+			rewards: [{
+				id: "000000000002038A"
+				type: "xp"
+				xp: 80
+			}]
+			tasks: [{
+				entity: "thaumaturge:cultist_knight"
+				id: "000000000002038B"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["00000000000200DB"]
+			icon: {
+				id: "thaumaturge:primordial_pearl"
+			}
+			id: "00000000000200BE"
+			rewards: [
+				{
+					id: "000000000002038C"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "000000000002038D"
+					item: {
+						count: 1
+						id: "thaumaturge:loot_bag_rare"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002038E"
+				item: { count: 1, id: "thaumaturge:primordial_pearl" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["00000000000200B2"]
+			icon: {
+				id: "thaumaturge:salis_mundus"
+			}
+			id: "00000000000200BF"
+			rewards: [
+				{
+					id: "000000000002038F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					count: 4
+					id: "0000000000020390"
+					item: {
+						count: 1
+						id: "thaumaturge:salis_mundus"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020391"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["00000000000200B4"]
+			icon: {
+				id: "thaumaturge:scribing_tools"
+			}
+			id: "00000000000200C0"
+			rewards: [{
+				id: "0000000000020392"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "0000000000020393"
+				item: { count: 1, id: "thaumaturge:scribing_tools" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["00000000000200C0"]
+			icon: {
+				id: "thaumaturge:deconstruction_table"
+			}
+			id: "00000000000200C1"
+			rewards: [
+				{
+					id: "0000000000020394"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 6
+					id: "0000000000020395"
+					item: {
+						count: 1
+						id: "thaumaturge:salis_mundus"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020396"
+				item: { count: 1, id: "thaumaturge:deconstruction_table" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["00000000000200B6"]
+			icon: {
+				id: "thaumaturge:smelter_basic"
+			}
+			id: "00000000000200C2"
+			rewards: [{
+				id: "0000000000020397"
+				type: "xp"
+				xp: 45
+			}]
+			tasks: [{
+				id: "0000000000020398"
+				item: { count: 1, id: "thaumaturge:smelter_basic" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"00000000000200C2"
+				"00000000000200B7"
+			]
+			icon: {
+				id: "thaumaturge:tube"
+			}
+			id: "00000000000200C3"
+			rewards: [{
+				id: "0000000000020399"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "000000000002039A"
+					item: { count: 1, id: "thaumaturge:tube" }
+					type: "item"
+				}
+				{
+					id: "000000000002039B"
+					item: { count: 1, id: "thaumaturge:tube_filter" }
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["00000000000200C2"]
+			icon: {
+				id: "thaumaturge:centrifuge"
+			}
+			id: "00000000000200C4"
+			rewards: [{
+				id: "000000000002039C"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "000000000002039D"
+				item: { count: 1, id: "thaumaturge:centrifuge" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["00000000000200C4"]
+			icon: {
+				id: "thaumaturge:essentia_crystal"
+			}
+			id: "00000000000200C5"
+			rewards: [
+				{
+					id: "000000000002039E"
+					type: "xp"
+					xp: 65
+				}
+				{
+					count: 2
+					id: "000000000002039F"
+					item: {
+						count: 1
+						id: "thaumaturge:essentia_crystal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "00000000000203A0"
+				item: { count: 1, id: "thaumaturge:essentia_crystal" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 14.0d
+		}
+		{
+			dependencies: [
+				"00000000000200C5"
+				"00000000000200C3"
+			]
+			icon: {
+				id: "thaumaturge:thaumatorium"
+			}
+			id: "00000000000200C6"
+			rewards: [{
+				id: "00000000000203A1"
+				type: "xp"
+				xp: 90
+			}]
+			tasks: [{
+				id: "00000000000203A2"
+				item: { count: 1, id: "thaumaturge:thaumatorium" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["00000000000200B5"]
+			icon: {
+				id: "thaumaturge:golem_builder"
+			}
+			id: "00000000000200C7"
+			rewards: [{
+				id: "00000000000203A3"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "00000000000203A4"
+				item: { count: 1, id: "thaumaturge:golem_builder" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["00000000000200C7"]
+			icon: {
+				id: "thaumaturge:seal_harvest"
+			}
+			id: "00000000000200C8"
+			rewards: [{
+				id: "00000000000203A5"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [
+				{
+					id: "00000000000203A6"
+					item: { count: 1, id: "thaumaturge:seal_harvest" }
+					type: "item"
+				}
+				{
+					id: "00000000000203A7"
+					item: { count: 1, id: "thaumaturge:seal_pickup" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["00000000000200C7"]
+			icon: {
+				id: "thaumaturge:golem_fetter"
+			}
+			id: "00000000000200C9"
+			rewards: [{
+				id: "00000000000203A8"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [
+				{
+					id: "00000000000203A9"
+					item: { count: 1, id: "thaumaturge:golem_fetter" }
+					type: "item"
+				}
+				{
+					id: "00000000000203AA"
+					item: { count: 1, id: "thaumaturge:golem_bell" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["00000000000200B3"]
+			icon: {
+				id: "thaumaturge:focus_1"
+			}
+			id: "00000000000200CA"
+			rewards: [{
+				id: "00000000000203AB"
+				type: "xp"
+				xp: 45
+			}]
+			tasks: [{
+				id: "00000000000203AC"
+				item: { count: 1, id: "thaumaturge:focus_1" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["00000000000200CA"]
+			icon: {
+				id: "thaumaturge:focus_pouch"
+			}
+			id: "00000000000200CB"
+			rewards: [{
+				id: "00000000000203AD"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "00000000000203AE"
+				item: { count: 1, id: "thaumaturge:focus_pouch" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"00000000000200B3"
+				"00000000000200BB"
+			]
+			icon: {
+				id: "thaumaturge:wand_cap_thaumium"
+			}
+			id: "00000000000200CC"
+			rewards: [{
+				id: "00000000000203AF"
+				type: "xp"
+				xp: 65
+			}]
+			tasks: [
+				{
+					id: "00000000000203B0"
+					item: { count: 1, id: "thaumaturge:wand_cap_thaumium" }
+					type: "item"
+				}
+				{
+					id: "00000000000203B1"
+					item: { count: 1, id: "thaumaturge:wand_rod_silverwood" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["00000000000200CC"]
+			icon: {
+				id: "thaumaturge:wand_rod_silverwood"
+			}
+			id: "00000000000200CD"
+			rewards: [{
+				id: "00000000000203B2"
+				type: "xp"
+				xp: 90
+			}]
+			tasks: [{
+				id: "00000000000203B3"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["00000000000200B3"]
+			icon: {
+				id: "thaumaturge:vis_relay"
+			}
+			id: "00000000000200CE"
+			rewards: [{
+				id: "00000000000203B4"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "00000000000203B5"
+					item: { count: 1, id: "thaumaturge:vis_relay" }
+					type: "item"
+				}
+				{
+					id: "00000000000203B6"
+					item: { count: 1, id: "thaumaturge:vis_battery" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["00000000000200CE"]
+			icon: {
+				id: "thaumaturge:vis_generator"
+			}
+			id: "00000000000200CF"
+			rewards: [{
+				id: "00000000000203B7"
+				type: "xp"
+				xp: 65
+			}]
+			tasks: [{
+				id: "00000000000203B8"
+				item: { count: 1, id: "thaumaturge:vis_generator" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["00000000000200CE"]
+			icon: {
+				id: "thaumaturge:node_stabilizer"
+			}
+			id: "00000000000200D0"
+			rewards: [{
+				id: "00000000000203B9"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "00000000000203BA"
+				item: { count: 1, id: "thaumaturge:node_stabilizer" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["00000000000200CF"]
+			icon: {
+				id: "thaumaturge:thaumostatic_harness"
+			}
+			id: "00000000000200D1"
+			rewards: [{
+				id: "00000000000203BB"
+				type: "xp"
+				xp: 90
+			}]
+			tasks: [{
+				id: "00000000000203BC"
+				item: { count: 1, id: "thaumaturge:thaumostatic_harness" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["00000000000200BA"]
+			icon: {
+				id: "thaumaturge:pedestal_arcane"
+			}
+			id: "00000000000200D2"
+			rewards: [{
+				id: "00000000000203BD"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "00000000000203BE"
+					item: { count: 1, id: "thaumaturge:pedestal_arcane" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "00000000000203BF"
+					item: { count: 1, id: "thaumaturge:pillar_arcane" }
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"00000000000200D2"
+				"00000000000200BB"
+			]
+			icon: {
+				id: "thaumaturge:thaumium_helm"
+			}
+			id: "00000000000200D3"
+			rewards: [{
+				id: "00000000000203C0"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "00000000000203C1"
+				item: { count: 1, id: "thaumaturge:thaumium_helm" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["00000000000200D3"]
+			icon: {
+				id: "thaumaturge:thaumium_chest"
+			}
+			id: "00000000000200D4"
+			rewards: [{
+				id: "00000000000203C2"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "00000000000203C3"
+					item: { count: 1, id: "thaumaturge:thaumium_helm" }
+					type: "item"
+				}
+				{
+					id: "00000000000203C4"
+					item: { count: 1, id: "thaumaturge:thaumium_chest" }
+					type: "item"
+				}
+				{
+					id: "00000000000203C5"
+					item: { count: 1, id: "thaumaturge:thaumium_legs" }
+					type: "item"
+				}
+				{
+					id: "00000000000203C6"
+					item: { count: 1, id: "thaumaturge:thaumium_boots" }
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["00000000000200BC"]
+			icon: {
+				id: "thaumaturge:void_chest"
+			}
+			id: "00000000000200D5"
+			rewards: [{
+				id: "00000000000203C7"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [
+				{
+					id: "00000000000203C8"
+					item: { count: 1, id: "thaumaturge:void_helm" }
+					type: "item"
+				}
+				{
+					id: "00000000000203C9"
+					item: { count: 1, id: "thaumaturge:void_chest" }
+					type: "item"
+				}
+				{
+					id: "00000000000203CA"
+					item: { count: 1, id: "thaumaturge:void_legs" }
+					type: "item"
+				}
+				{
+					id: "00000000000203CB"
+					item: { count: 1, id: "thaumaturge:void_boots" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["00000000000200BC"]
+			icon: {
+				id: "thaumaturge:void_pickaxe"
+			}
+			id: "00000000000200D6"
+			rewards: [{
+				id: "00000000000203CC"
+				type: "xp"
+				xp: 120
+			}]
+			tasks: [
+				{
+					id: "00000000000203CD"
+					item: { count: 1, id: "thaumaturge:void_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "00000000000203CE"
+					item: { count: 1, id: "thaumaturge:void_sword" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["00000000000200D3"]
+			icon: {
+				id: "thaumaturge:elemental_pickaxe"
+			}
+			id: "00000000000200D7"
+			rewards: [{
+				id: "00000000000203CF"
+				type: "xp"
+				xp: 110
+			}]
+			tasks: [
+				{
+					id: "00000000000203D0"
+					item: { count: 1, id: "thaumaturge:elemental_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "00000000000203D1"
+					item: { count: 1, id: "thaumaturge:elemental_sword" }
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["00000000000200B5"]
+			icon: {
+				id: "thaumaturge:grapple_gun"
+			}
+			id: "00000000000200D8"
+			rewards: [{
+				id: "00000000000203D2"
+				type: "xp"
+				xp: 45
+			}]
+			tasks: [{
+				id: "00000000000203D3"
+				item: { count: 1, id: "thaumaturge:grapple_gun" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["00000000000200B5"]
+			icon: {
+				id: "thaumaturge:mirror"
+			}
+			id: "00000000000200D9"
+			rewards: [{
+				id: "00000000000203D4"
+				type: "xp"
+				xp: 45
+			}]
+			tasks: [
+				{
+					id: "00000000000203D5"
+					item: { count: 1, id: "thaumaturge:mirror" }
+					type: "item"
+				}
+				{
+					id: "00000000000203D6"
+					item: { count: 1, id: "thaumaturge:mirror_essentia" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["00000000000200B5"]
+			icon: {
+				id: "thaumaturge:hungry_chest"
+			}
+			id: "00000000000200DA"
+			rewards: [{
+				id: "00000000000203D7"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "00000000000203D8"
+				item: { count: 1, id: "thaumaturge:hungry_chest" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["00000000000200BD"]
+			icon: {
+				id: "thaumaturge:cultist_leader_spawn_egg"
+			}
+			id: "00000000000200DB"
+			rewards: [{
+				id: "00000000000203D9"
+				type: "xp"
+				xp: 110
+			}]
+			tasks: [{
+				entity: "thaumaturge:cultist_leader"
+				id: "00000000000203DA"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["00000000000200BD"]
+			icon: {
+				id: "thaumaturge:crimson_plate_chest"
+			}
+			id: "00000000000200DC"
+			rewards: [{
+				id: "00000000000203DB"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [
+				{
+					id: "00000000000203DC"
+					item: { count: 1, id: "thaumaturge:crimson_plate_chest" }
+					type: "item"
+				}
+				{
+					id: "00000000000203DD"
+					item: { count: 1, id: "thaumaturge:crimson_plate_helm" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["00000000000200BD"]
+			icon: {
+				id: "thaumaturge:loot_bag_rare"
+			}
+			id: "00000000000200DD"
+			rewards: [{
+				id: "00000000000203DE"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [
+				{
+					id: "00000000000203DF"
+					item: { count: 1, id: "thaumaturge:loot_bag_common" }
+					type: "item"
+				}
+				{
+					id: "00000000000203E0"
+					item: { count: 1, id: "thaumaturge:loot_bag_uncommon" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["00000000000200BE"]
+			icon: {
+				id: "thaumaturge:eldritch_eye"
+			}
+			id: "00000000000200DE"
+			rewards: [{
+				id: "00000000000203E1"
+				type: "xp"
+				xp: 120
+			}]
+			tasks: [{
+				id: "00000000000203E2"
+				item: { count: 1, id: "thaumaturge:eldritch_eye" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["00000000000200DE"]
+			icon: {
+				id: "thaumaturge:eldritch_altar"
+			}
+			id: "00000000000200DF"
+			rewards: [{
+				id: "00000000000203E3"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "00000000000203E4"
+				item: { count: 1, id: "thaumaturge:eldritch_altar" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["00000000000200DE"]
+			icon: {
+				id: "thaumaturge:sanity_soap"
+			}
+			id: "00000000000200E0"
+			rewards: [{
+				id: "00000000000203E5"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				count: 2L
+				id: "00000000000203E6"
+				item: { count: 1, id: "thaumaturge:sanity_soap" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["00000000000200BE"]
+			icon: {
+				id: "thaumaturge:primordial_pearl"
+			}
+			id: "00000000000200E1"
+			rewards: [
+				{
+					id: "00000000000203E7"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "00000000000203E8"
+					item: {
+						count: 1
+						id: "thaumaturge:loot_bag_common"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000203E9"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["00000000000200DE"]
+			icon: {
+				id: "thaumaturge:eldritch_guardian_spawn_egg"
+			}
+			id: "00000000000200E2"
+			rewards: [{
+				id: "00000000000203EA"
+				type: "xp"
+				xp: 170
+			}]
+			tasks: [{
+				entity: "thaumaturge:eldritch_guardian"
+				id: "00000000000203EB"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.0d
+			y: 20.0d
+		}
+		{
+			dependencies: [
+				"00000000000200DF"
+				"00000000000200BE"
+			]
+			icon: {
+				id: "thaumaturge:causality_collapser"
+			}
+			id: "00000000000200E3"
+			rewards: [
+				{
+					id: "00000000000203EC"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "00000000000203ED"
+					item: {
+						count: 1
+						id: "thaumaturge:causality_collapser"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000203EE"
+				item: { count: 1, id: "thaumaturge:causality_collapser" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["00000000000200E2"]
+			icon: {
+				id: "thaumaturge:eldritch_eye"
+			}
+			id: "00000000000200E4"
+			rewards: [
+				{
+					id: "00000000000203EF"
+					type: "xp"
+					xp: 400
+				}
+				{
+					count: 2
+					id: "00000000000203F0"
+					item: {
+						count: 1
+						id: "thaumaturge:loot_bag_rare"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "thaumaturge:eldritch_hierophant"
+				id: "00000000000203F1"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.0d
+			y: 22.0d
+		}
+	]
+}

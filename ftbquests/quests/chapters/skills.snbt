@@ -1,0 +1,325 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "skills"
+	group: "0000000000020004"
+	icon: {
+		id: "minecraft:experience_bottle"
+	}
+	id: "0000000000020188"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:experience_bottle"
+			}
+			id: "0000000000020189"
+			rewards: [
+				{
+					id: "00000000000205D3"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "00000000000205D4"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000205D5"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0000000000020189"]
+			icon: {
+				id: "minecraft:name_tag"
+			}
+			id: "000000000002018A"
+			rewards: [
+				{
+					id: "00000000000205D6"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "00000000000205D7"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000205D8"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0000000000020189"]
+			icon: {
+				id: "minecraft:written_book"
+			}
+			id: "000000000002018B"
+			rewards: [
+				{
+					id: "00000000000205D9"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "00000000000205DA"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000205DB"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0000000000020189"]
+			icon: {
+				id: "minecraft:enchanting_table"
+			}
+			id: "000000000002018C"
+			rewards: [
+				{
+					id: "00000000000205DC"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "00000000000205DD"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "00000000000205DE"
+					item: { count: 1, id: "minecraft:enchanting_table" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "00000000000205DF"
+					item: { count: 1, id: "minecraft:book" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["000000000002018C"]
+			icon: {
+				id: "minecraft:wither_skeleton_skull"
+			}
+			id: "000000000002018D"
+			rewards: [
+				{
+					id: "00000000000205E0"
+					type: "xp"
+					xp: 225
+				}
+				{
+					id: "00000000000205E1"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "00000000000205E2"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "00000000000205E3"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "minecraft:wither"
+				id: "00000000000205E4"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["000000000002018C"]
+			icon: {
+				id: "minecraft:sculk_shrieker"
+			}
+			id: "000000000002018E"
+			rewards: [
+				{
+					id: "00000000000205E5"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "00000000000205E6"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "00000000000205E7"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "00000000000205E8"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "minecraft:warden"
+				id: "00000000000205E9"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["000000000002018C"]
+			icon: {
+				id: "minecraft:heart_of_the_sea"
+			}
+			id: "000000000002018F"
+			rewards: [
+				{
+					id: "00000000000205EA"
+					type: "xp"
+					xp: 225
+				}
+				{
+					id: "00000000000205EB"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "00000000000205EC"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "00000000000205ED"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "minecraft:elder_guardian"
+				id: "00000000000205EE"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"000000000002018D"
+				"000000000002018E"
+				"000000000002018F"
+			]
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "0000000000020190"
+			rewards: [
+				{
+					id: "00000000000205EF"
+					type: "xp"
+					xp: 750
+				}
+				{
+					id: "00000000000205F0"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "00000000000205F1"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "00000000000205F2"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000205F3"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+	]
+}

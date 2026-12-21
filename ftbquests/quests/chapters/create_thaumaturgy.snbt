@@ -1,0 +1,452 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create_thaumaturgy"
+	group: "0000000000020002"
+	icon: {
+		id: "create_thaumaturgy:arcane_casing"
+	}
+	id: "00000000000200E5"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create_thaumaturgy:carved_arcane_stone"
+			}
+			id: "00000000000200E6"
+			rewards: [
+				{
+					id: "00000000000203F2"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "00000000000203F3"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "00000000000203F4"
+				item: { count: 1, id: "create_thaumaturgy:carved_arcane_stone" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["00000000000200E6"]
+			icon: {
+				id: "create_thaumaturgy:arcane_casing"
+			}
+			id: "00000000000200E7"
+			rewards: [
+				{
+					id: "00000000000203F5"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "00000000000203F6"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000203F7"
+				item: { count: 1, id: "create_thaumaturgy:arcane_casing" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["00000000000200E6"]
+			icon: {
+				id: "create_thaumaturgy:arcane_formula"
+			}
+			id: "00000000000200E8"
+			rewards: [
+				{
+					id: "00000000000203F8"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "00000000000203F9"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000203FA"
+				item: { count: 1, id: "create_thaumaturgy:arcane_formula" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["00000000000200E8"]
+			icon: {
+				id: "create_thaumaturgy:formula_ledger"
+			}
+			id: "00000000000200E9"
+			rewards: [
+				{
+					id: "00000000000203FB"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "00000000000203FC"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000203FD"
+				item: { count: 1, id: "create_thaumaturgy:formula_ledger" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["00000000000200E8"]
+			icon: {
+				id: "create_thaumaturgy:arcane_lantern"
+			}
+			id: "00000000000200EA"
+			rewards: [
+				{
+					id: "00000000000203FE"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "00000000000203FF"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020400"
+				item: { count: 1, id: "create_thaumaturgy:arcane_lantern" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["00000000000200EA"]
+			icon: {
+				id: "create_thaumaturgy:aura_barometer"
+			}
+			id: "00000000000200EB"
+			rewards: [
+				{
+					id: "0000000000020401"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "0000000000020402"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020403"
+				item: { count: 1, id: "create_thaumaturgy:aura_barometer" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["00000000000200EB"]
+			icon: {
+				id: "create_thaumaturgy:aura_diffuser"
+			}
+			id: "00000000000200EC"
+			rewards: [
+				{
+					id: "0000000000020404"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0000000000020405"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020406"
+				item: { count: 1, id: "create_thaumaturgy:aura_diffuser" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["00000000000200E7"]
+			icon: {
+				id: "create_thaumaturgy:drafting_table"
+			}
+			id: "00000000000200ED"
+			rewards: [
+				{
+					id: "0000000000020407"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "0000000000020408"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020409"
+				item: { count: 1, id: "create_thaumaturgy:drafting_table" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["00000000000200ED"]
+			icon: {
+				id: "create_thaumaturgy:thaumic_mechanism"
+			}
+			id: "00000000000200EE"
+			rewards: [
+				{
+					id: "000000000002040A"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "000000000002040B"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "000000000002040C"
+				item: { count: 1, id: "create_thaumaturgy:thaumic_mechanism" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"00000000000200E7"
+				"00000000000200E8"
+			]
+			icon: {
+				id: "create_thaumaturgy:arcane_assembler"
+			}
+			id: "00000000000200EF"
+			rewards: [
+				{
+					id: "000000000002040D"
+					type: "xp"
+					xp: 90
+				}
+				{
+					id: "000000000002040E"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002040F"
+				item: { count: 1, id: "create_thaumaturgy:arcane_assembler" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["00000000000200EF"]
+			icon: {
+				id: "create_thaumaturgy:arcane_projector"
+			}
+			id: "00000000000200F0"
+			rewards: [
+				{
+					id: "0000000000020410"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "0000000000020411"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020412"
+				item: { count: 1, id: "create_thaumaturgy:arcane_projector" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["00000000000200EE"]
+			icon: {
+				id: "create_thaumaturgy:astral_gyroscopic_stabiliser"
+			}
+			id: "00000000000200F1"
+			rewards: [
+				{
+					id: "0000000000020413"
+					type: "xp"
+					xp: 90
+				}
+				{
+					id: "0000000000020414"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020415"
+				item: { count: 1, id: "create_thaumaturgy:astral_gyroscopic_stabiliser" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["00000000000200F1"]
+			icon: {
+				id: "create_thaumaturgy:colossus_heart"
+			}
+			id: "00000000000200F2"
+			rewards: [
+				{
+					id: "0000000000020416"
+					type: "xp"
+					xp: 135
+				}
+				{
+					id: "0000000000020417"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0000000000020418"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020419"
+				item: { count: 1, id: "create_thaumaturgy:colossus_heart" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["00000000000200F2"]
+			icon: {
+				id: "create_thaumaturgy:brass_colossus_spawn_egg"
+			}
+			id: "00000000000200F3"
+			rewards: [
+				{
+					id: "000000000002041A"
+					type: "xp"
+					xp: 225
+				}
+				{
+					id: "000000000002041B"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "000000000002041C"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "000000000002041D"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "create_thaumaturgy:brass_colossus"
+				id: "000000000002041E"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: 7.5d
+		}
+	]
+}

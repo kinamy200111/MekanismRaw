@@ -1,0 +1,1630 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tacz"
+	group: "0000000000020003"
+	icon: {
+		id: "tacz:gun_smith_table"
+	}
+	id: "000000000002014B"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "tacz:gun_smith_table"
+			}
+			id: "000000000002014C"
+			rewards: [
+				{
+					id: "0000000000020526"
+					type: "xp"
+					xp: 30
+				}
+				{
+					count: 8
+					id: "0000000000020527"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020528"
+				item: { count: 1, id: "tacz:gun_smith_table" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["000000000002014C"]
+			icon: {
+				id: "tacz:gun_pegboard"
+			}
+			id: "000000000002014D"
+			rewards: [{
+				id: "0000000000020529"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "000000000002052A"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["000000000002014C"]
+			icon: {
+				id: "tacz:ammo_box"
+			}
+			id: "000000000002014E"
+			rewards: [
+				{
+					id: "000000000002052B"
+					type: "xp"
+					xp: 30
+				}
+				{
+					count: 8
+					id: "000000000002052C"
+					item: {
+						count: 1
+						id: "minecraft:gunpowder"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002052D"
+				item: { count: 1, id: "tacz:ammo_box" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["000000000002014C"]
+			icon: {
+				id: "tacz:target"
+			}
+			id: "000000000002014F"
+			rewards: [{
+				id: "000000000002052E"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "000000000002052F"
+				item: { count: 1, id: "tacz:target" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["000000000002014E"]
+			icon: {
+				id: "tacz:ammo_storage"
+			}
+			id: "0000000000020150"
+			rewards: [{
+				id: "0000000000020530"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "0000000000020531"
+				item: { count: 1, id: "tacz:ammo_storage" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000020150"]
+			icon: {
+				id: "tacz:ammo_storage_gold"
+			}
+			id: "0000000000020151"
+			rewards: [
+				{
+					id: "0000000000020532"
+					type: "xp"
+					xp: 55
+				}
+				{
+					count: 4
+					id: "0000000000020533"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020534"
+				item: { count: 1, id: "tacz:ammo_storage_gold" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["000000000002014C"]
+			icon: {
+				id: "tacz:gun_pegboard"
+			}
+			id: "0000000000020152"
+			rewards: [{
+				id: "0000000000020535"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "0000000000020536"
+				item: { count: 1, id: "tacz:gun_pegboard" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["0000000000020152"]
+			icon: {
+				id: "tacz:gun_display_case"
+			}
+			id: "0000000000020153"
+			rewards: [{
+				id: "0000000000020537"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "0000000000020538"
+				item: { count: 1, id: "tacz:gun_display_case" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["000000000002014E"]
+			icon: {
+				id: "tacz:ammo_storage"
+			}
+			id: "0000000000020154"
+			rewards: [
+				{
+					id: "0000000000020539"
+					type: "xp"
+					xp: 25
+				}
+				{
+					count: 8
+					id: "000000000002053A"
+					item: {
+						count: 1
+						id: "minecraft:gunpowder"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002053B"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["000000000002015C"]
+			icon: {
+				id: "tacz:target"
+			}
+			id: "0000000000020155"
+			rewards: [{
+				id: "000000000002053C"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "000000000002053D"
+				type: "checkmark"
+			}]
+			x: -6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000020155"]
+			icon: {
+				id: "tacz:target_minecart"
+			}
+			id: "0000000000020156"
+			rewards: [{
+				id: "000000000002053E"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "000000000002053F"
+				type: "checkmark"
+			}]
+			x: -10.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000020155"]
+			icon: {
+				id: "tacz:ammo_storage"
+			}
+			id: "0000000000020157"
+			rewards: [{
+				id: "0000000000020540"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "0000000000020541"
+				type: "checkmark"
+			}]
+			x: -6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000020155"]
+			icon: {
+				id: "tacz:statue"
+			}
+			id: "0000000000020158"
+			rewards: [{
+				id: "0000000000020542"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "0000000000020543"
+				type: "checkmark"
+			}]
+			x: -8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000020157"]
+			icon: {
+				id: "tacz:gun_display_case"
+			}
+			id: "0000000000020159"
+			rewards: [{
+				id: "0000000000020544"
+				type: "xp"
+				xp: 45
+			}]
+			tasks: [{
+				id: "0000000000020545"
+				type: "checkmark"
+			}]
+			x: -4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000020157"]
+			icon: {
+				id: "tacz:ammo_storage_diamond"
+			}
+			id: "000000000002015A"
+			rewards: [{
+				id: "0000000000020546"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "0000000000020547"
+				type: "checkmark"
+			}]
+			x: -8.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0000000000020157"]
+			icon: {
+				id: "tacz:target"
+			}
+			id: "000000000002015B"
+			rewards: [{
+				id: "0000000000020548"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "0000000000020549"
+				type: "checkmark"
+			}]
+			x: -6.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["000000000002014C"]
+			icon: {
+				id: "tacz:gun_smith_table"
+			}
+			id: "000000000002015C"
+			rewards: [
+				{
+					id: "000000000002054A"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 8
+					id: "000000000002054B"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002054C"
+				type: "checkmark"
+			}]
+			x: -6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["000000000002014E"]
+			icon: {
+				id: "tacz:ammo_storage_gold"
+			}
+			id: "000000000002015D"
+			rewards: [
+				{
+					id: "000000000002054D"
+					type: "xp"
+					xp: 30
+				}
+				{
+					count: 8
+					id: "000000000002054E"
+					item: {
+						count: 1
+						id: "minecraft:gunpowder"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002054F"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["000000000002015C"]
+			icon: {
+				id: "tacz:gun_display_case"
+			}
+			id: "000000000002015E"
+			rewards: [{
+				id: "0000000000020550"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "0000000000020551"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["000000000002015E"]
+			icon: {
+				id: "tacz:gun_pegboard"
+			}
+			id: "000000000002015F"
+			rewards: [{
+				id: "0000000000020552"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "0000000000020553"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["000000000002015E"]
+			icon: {
+				id: "tacz:gun_display_case"
+			}
+			id: "0000000000020160"
+			rewards: [{
+				id: "0000000000020554"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "0000000000020555"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["000000000002015E"]
+			icon: {
+				id: "tacz:glow_gun_pegboard"
+			}
+			id: "0000000000020161"
+			rewards: [{
+				id: "0000000000020556"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "0000000000020557"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["000000000002015E"]
+			icon: {
+				id: "tacz:ammo_storage"
+			}
+			id: "0000000000020162"
+			rewards: [{
+				id: "0000000000020558"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "0000000000020559"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["000000000002015E"]
+			icon: {
+				id: "tacz:glow_gun_pegboard"
+			}
+			id: "0000000000020163"
+			rewards: [{
+				id: "000000000002055A"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "000000000002055B"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["000000000002014D"]
+			icon: {
+				id: "tacz:glow_gun_pegboard"
+			}
+			id: "0000000000020164"
+			rewards: [{
+				id: "000000000002055C"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "000000000002055D"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000020164"]
+			icon: {
+				id: "tacz:gun_display_case"
+			}
+			id: "0000000000020165"
+			rewards: [{
+				id: "000000000002055E"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "000000000002055F"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000020150"]
+			icon: {
+				id: "tacz:ammo_box"
+			}
+			id: "0000000000020166"
+			rewards: [{
+				id: "0000000000020560"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "0000000000020561"
+				item: { count: 1, id: "tacz:ammo_box" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000020151"]
+			icon: {
+				id: "tacz:ammo_storage_diamond"
+			}
+			id: "0000000000020167"
+			rewards: [
+				{
+					id: "0000000000020562"
+					type: "xp"
+					xp: 65
+				}
+				{
+					count: 2
+					id: "0000000000020563"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020564"
+				item: { count: 1, id: "tacz:ammo_storage_diamond" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["000000000002014F"]
+			icon: {
+				id: "tacz:target_minecart"
+			}
+			id: "0000000000020168"
+			rewards: [{
+				id: "0000000000020565"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "0000000000020566"
+				item: { count: 1, id: "tacz:target_minecart" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0000000000020152"]
+			icon: {
+				id: "tacz:glow_gun_pegboard"
+			}
+			id: "0000000000020169"
+			rewards: [{
+				id: "0000000000020567"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "0000000000020568"
+				item: { count: 1, id: "tacz:glow_gun_pegboard" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["0000000000020153"]
+			icon: {
+				id: "tacz:statue"
+			}
+			id: "000000000002016A"
+			rewards: [{
+				id: "0000000000020569"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "000000000002056A"
+				item: { count: 1, id: "tacz:statue" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["000000000002014F"]
+			icon: {
+				id: "tacz:target"
+			}
+			id: "000000000002016B"
+			rewards: [
+				{
+					id: "000000000002056B"
+					type: "xp"
+					xp: 35
+				}
+				{
+					count: 4
+					id: "000000000002056C"
+					item: {
+						count: 1
+						id: "minecraft:gunpowder"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002056D"
+				type: "checkmark"
+			}]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"0000000000020157"
+				"0000000000020158"
+				"0000000000020159"
+				"000000000002015A"
+				"000000000002015B"
+			]
+			icon: {
+				id: "tacz:gun_smith_table"
+			}
+			id: "000000000002016C"
+			rewards: [
+				{
+					id: "000000000002056E"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 4
+					id: "000000000002056F"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020570"
+				type: "checkmark"
+			}]
+			x: -6.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["000000000002016C"]
+			icon: {
+				id: "minecraft:iron_block"
+			}
+			id: "0000000000030001"
+			rewards: [{
+				id: "0000000000030003"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "0000000000030002"
+				type: "kill"
+				value: 250L
+			}]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0000000000030001"]
+			icon: {
+				id: "minecraft:iron_block"
+			}
+			id: "0000000000030101"
+			rewards: [{
+				id: "0000000000030103"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "minecraft:warden"
+				id: "0000000000030102"
+				type: "kill"
+				value: 3L
+			}]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0000000000030101"]
+			icon: {
+				id: "minecraft:iron_block"
+			}
+			id: "0000000000030201"
+			rewards: [{
+				id: "0000000000030203"
+				type: "xp"
+				xp: 120
+			}]
+			tasks: [{
+				boss: "minecraft:wither"
+				duration: 120
+				enemies: 15
+				heal_percent: 5.0d
+				id: "0000000000030202"
+				radius: 16.0d
+				respawn_ticks: 100
+				statists: [
+					"minecraft:zombie"
+					"minecraft:skeleton"
+					"minecraft:husk"
+					"minecraft:stray"
+					"minecraft:spider"
+					"minecraft:creeper"
+					"minecraft:witch"
+					"minecraft:pillager"
+				]
+				type: "rathubaddon:survive_wave"
+			}]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0000000000030201"]
+			icon: {
+				id: "minecraft:iron_block"
+			}
+			id: "0000000000030301"
+			rewards: [{
+				id: "0000000000030303"
+				table_data: {
+					loot_size: 1
+					rewards: [
+						{
+							command: "/rathubaddon give @p rathub:warlord"
+							id: "0000000000030304"
+							permission_level: 2
+							type: "command"
+						}
+						{
+							command: "/rathubaddon give @p rathub:reaper"
+							id: "0000000000030305"
+							permission_level: 2
+							type: "command"
+						}
+						{
+							command: "/rathubaddon give @p rathub:hurricane"
+							id: "0000000000030306"
+							permission_level: 2
+							type: "command"
+						}
+					]
+				}
+				table_id: -1L
+				type: "choice"
+			}]
+			tasks: [{
+				id: "0000000000030302"
+				type: "checkmark"
+			}]
+			x: 22.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["000000000002016C"]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "0000000000031001"
+			rewards: [{
+				id: "0000000000031003"
+				type: "xp"
+				xp: 65
+			}]
+			tasks: [{
+				entity: "minecraft:skeleton"
+				id: "0000000000031002"
+				type: "kill"
+				value: 210L
+			}]
+			x: 16.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0000000000031001"]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "0000000000031101"
+			rewards: [{
+				id: "0000000000031103"
+				type: "xp"
+				xp: 105
+			}]
+			tasks: [{
+				entity: "minecraft:evoker"
+				id: "0000000000031102"
+				type: "kill"
+				value: 6L
+			}]
+			x: 18.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0000000000031101"]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "0000000000031201"
+			rewards: [{
+				id: "0000000000031203"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [{
+				boss: "minecraft:ravager"
+				duration: 150
+				enemies: 12
+				heal_percent: 4.0d
+				id: "0000000000031202"
+				radius: 18.0d
+				respawn_ticks: 120
+				statists: [
+					"minecraft:zombie"
+					"minecraft:skeleton"
+					"minecraft:husk"
+					"minecraft:pillager"
+					"minecraft:vindicator"
+					"minecraft:witch"
+				]
+				type: "rathubaddon:survive_wave"
+			}]
+			x: 20.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0000000000031201"]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "0000000000031301"
+			rewards: [{
+				id: "0000000000031303"
+				table_data: {
+					loot_size: 1
+					rewards: [
+						{
+							command: "/rathubaddon give @p rathub:avenger"
+							id: "0000000000031304"
+							permission_level: 2
+							type: "command"
+						}
+						{
+							command: "/rathubaddon give @p rathub:vanguard"
+							id: "0000000000031305"
+							permission_level: 2
+							type: "command"
+						}
+						{
+							command: "/rathubaddon give @p rathub:overlord"
+							id: "0000000000031306"
+							permission_level: 2
+							type: "command"
+						}
+					]
+				}
+				table_id: -1L
+				type: "choice"
+			}]
+			tasks: [{
+				id: "0000000000031302"
+				type: "checkmark"
+			}]
+			x: 22.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["000000000002016C"]
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "0000000000032001"
+			rewards: [{
+				id: "0000000000032003"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				entity: "minecraft:creeper"
+				id: "0000000000032002"
+				type: "kill"
+				value: 200L
+			}]
+			x: 16.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000032001"]
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "0000000000032101"
+			rewards: [{
+				id: "0000000000032103"
+				type: "xp"
+				xp: 110
+			}]
+			tasks: [{
+				entity: "minecraft:creeper"
+				id: "0000000000032102"
+				type: "kill"
+				value: 15L
+			}]
+			x: 18.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000032101"]
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "0000000000032201"
+			rewards: [{
+				id: "0000000000032203"
+				type: "xp"
+				xp: 130
+			}]
+			tasks: [{
+				boss: "minecraft:blaze"
+				duration: 90
+				enemies: 20
+				heal_percent: 7.0d
+				id: "0000000000032202"
+				radius: 14.0d
+				respawn_ticks: 60
+				statists: [
+					"minecraft:zombie"
+					"minecraft:skeleton"
+					"minecraft:stray"
+					"minecraft:spider"
+					"minecraft:creeper"
+					"minecraft:husk"
+				]
+				type: "rathubaddon:survive_wave"
+			}]
+			x: 20.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000032201"]
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "0000000000032301"
+			rewards: [{
+				id: "0000000000032303"
+				table_data: {
+					loot_size: 1
+					rewards: [
+						{
+							command: "/rathubaddon give @p rathub:viper"
+							id: "0000000000032304"
+							permission_level: 2
+							type: "command"
+						}
+						{
+							command: "/rathubaddon give @p rathub:phantom"
+							id: "0000000000032305"
+							permission_level: 2
+							type: "command"
+						}
+						{
+							command: "/rathubaddon give @p rathub:stinger"
+							id: "0000000000032306"
+							permission_level: 2
+							type: "command"
+						}
+					]
+				}
+				table_id: -1L
+				type: "choice"
+			}]
+			tasks: [{
+				id: "0000000000032302"
+				type: "checkmark"
+			}]
+			x: 22.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["000000000002016C"]
+			icon: {
+				id: "minecraft:gunpowder"
+			}
+			id: "0000000000033001"
+			rewards: [{
+				id: "0000000000033003"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				entity: "minecraft:spider"
+				id: "0000000000033002"
+				type: "kill"
+				value: 350L
+			}]
+			x: 16.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000033001"]
+			icon: {
+				id: "minecraft:gunpowder"
+			}
+			id: "0000000000033101"
+			rewards: [{
+				id: "0000000000033103"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				entity: "minecraft:ravager"
+				id: "0000000000033102"
+				type: "kill"
+				value: 8L
+			}]
+			x: 18.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000033101"]
+			icon: {
+				id: "minecraft:gunpowder"
+			}
+			id: "0000000000033201"
+			rewards: [{
+				id: "0000000000033203"
+				type: "xp"
+				xp: 135
+			}]
+			tasks: [{
+				boss: "minecraft:zoglin"
+				duration: 100
+				enemies: 18
+				heal_percent: 8.0d
+				id: "0000000000033202"
+				radius: 12.0d
+				respawn_ticks: 80
+				statists: [
+					"minecraft:zombie"
+					"minecraft:husk"
+					"minecraft:spider"
+					"minecraft:creeper"
+					"minecraft:pillager"
+					"minecraft:vindicator"
+				]
+				type: "rathubaddon:survive_wave"
+			}]
+			x: 20.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000033201"]
+			icon: {
+				id: "minecraft:gunpowder"
+			}
+			id: "0000000000033301"
+			rewards: [{
+				id: "0000000000033303"
+				table_data: {
+					loot_size: 1
+					rewards: [
+						{
+							command: "/rathubaddon give @p rathub:butcher"
+							id: "0000000000033304"
+							permission_level: 2
+							type: "command"
+						}
+						{
+							command: "/rathubaddon give @p rathub:tempest"
+							id: "0000000000033305"
+							permission_level: 2
+							type: "command"
+						}
+						{
+							command: "/rathubaddon give @p rathub:doom"
+							id: "0000000000033306"
+							permission_level: 2
+							type: "command"
+						}
+					]
+				}
+				table_id: -1L
+				type: "choice"
+			}]
+			tasks: [{
+				id: "0000000000033302"
+				type: "checkmark"
+			}]
+			x: 22.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["000000000002016C"]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "0000000000034001"
+			rewards: [{
+				id: "0000000000034003"
+				type: "xp"
+				xp: 80
+			}]
+			tasks: [{
+				entity: "minecraft:stray"
+				id: "0000000000034002"
+				type: "kill"
+				value: 100L
+			}]
+			x: 16.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0000000000034001"]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "0000000000034101"
+			rewards: [{
+				id: "0000000000034103"
+				type: "xp"
+				xp: 120
+			}]
+			tasks: [{
+				entity: "minecraft:ghast"
+				id: "0000000000034102"
+				type: "kill"
+				value: 10L
+			}]
+			x: 18.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0000000000034101"]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "0000000000034201"
+			rewards: [{
+				id: "0000000000034203"
+				type: "xp"
+				xp: 140
+			}]
+			tasks: [{
+				boss: "minecraft:warden"
+				duration: 120
+				enemies: 10
+				heal_percent: 3.0d
+				id: "0000000000034202"
+				radius: 24.0d
+				respawn_ticks: 140
+				statists: [
+					"minecraft:skeleton"
+					"minecraft:stray"
+					"minecraft:spider"
+					"minecraft:enderman"
+					"minecraft:phantom"
+				]
+				type: "rathubaddon:survive_wave"
+			}]
+			x: 20.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0000000000034201"]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "0000000000034301"
+			rewards: [{
+				id: "0000000000034303"
+				table_data: {
+					loot_size: 1
+					rewards: [
+						{
+							command: "/rathubaddon give @p rathub:verdict"
+							id: "0000000000034304"
+							permission_level: 2
+							type: "command"
+						}
+						{
+							command: "/rathubaddon give @p rathub:specter"
+							id: "0000000000034305"
+							permission_level: 2
+							type: "command"
+						}
+						{
+							command: "/rathubaddon give @p rathub:falcon"
+							id: "0000000000034306"
+							permission_level: 2
+							type: "command"
+						}
+					]
+				}
+				table_id: -1L
+				type: "choice"
+			}]
+			tasks: [{
+				id: "0000000000034302"
+				type: "checkmark"
+			}]
+			x: 22.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["000000000002016C"]
+			icon: {
+				id: "minecraft:target"
+			}
+			id: "0000000000035001"
+			rewards: [{
+				id: "0000000000035003"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				entity: "minecraft:drowned"
+				id: "0000000000035002"
+				type: "kill"
+				value: 200L
+			}]
+			x: 16.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["0000000000035001"]
+			icon: {
+				id: "minecraft:target"
+			}
+			id: "0000000000035101"
+			rewards: [{
+				id: "0000000000035103"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [{
+				entity: "minecraft:wither_skeleton"
+				id: "0000000000035102"
+				type: "kill"
+				value: 12L
+			}]
+			x: 18.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["0000000000035101"]
+			icon: {
+				id: "minecraft:target"
+			}
+			id: "0000000000035201"
+			rewards: [{
+				id: "0000000000035203"
+				type: "xp"
+				xp: 145
+			}]
+			tasks: [{
+				boss: "minecraft:piglin_brute"
+				duration: 130
+				enemies: 12
+				heal_percent: 4.0d
+				id: "0000000000035202"
+				radius: 18.0d
+				respawn_ticks: 110
+				statists: [
+					"minecraft:zombie"
+					"minecraft:skeleton"
+					"minecraft:husk"
+					"minecraft:pillager"
+					"minecraft:vindicator"
+					"minecraft:witch"
+				]
+				type: "rathubaddon:survive_wave"
+			}]
+			x: 20.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["0000000000035201"]
+			icon: {
+				id: "minecraft:target"
+			}
+			id: "0000000000035301"
+			rewards: [{
+				id: "0000000000035303"
+				table_data: {
+					loot_size: 1
+					rewards: [
+						{
+							command: "/rathubaddon give @p rathub:huntsman"
+							id: "0000000000035304"
+							permission_level: 2
+							type: "command"
+						}
+						{
+							command: "/rathubaddon give @p rathub:marksman"
+							id: "0000000000035305"
+							permission_level: 2
+							type: "command"
+						}
+						{
+							command: "/rathubaddon give @p rathub:raptor"
+							id: "0000000000035306"
+							permission_level: 2
+							type: "command"
+						}
+					]
+				}
+				table_id: -1L
+				type: "choice"
+			}]
+			tasks: [{
+				id: "0000000000035302"
+				type: "checkmark"
+			}]
+			x: 22.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["000000000002016C"]
+			icon: {
+				id: "minecraft:flint_and_steel"
+			}
+			id: "0000000000036001"
+			rewards: [{
+				id: "0000000000036003"
+				type: "xp"
+				xp: 90
+			}]
+			tasks: [{
+				entity: "minecraft:pillager"
+				id: "0000000000036002"
+				type: "kill"
+				value: 60L
+			}]
+			x: 16.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["0000000000036001"]
+			icon: {
+				id: "minecraft:flint_and_steel"
+			}
+			id: "0000000000036101"
+			rewards: [{
+				id: "0000000000036103"
+				type: "xp"
+				xp: 130
+			}]
+			tasks: [{
+				entity: "minecraft:wither"
+				id: "0000000000036102"
+				type: "kill"
+				value: 2L
+			}]
+			x: 18.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["0000000000036101"]
+			icon: {
+				id: "minecraft:flint_and_steel"
+			}
+			id: "0000000000036201"
+			rewards: [{
+				id: "0000000000036203"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				boss: "minecraft:evoker"
+				duration: 80
+				enemies: 16
+				heal_percent: 6.0d
+				id: "0000000000036202"
+				radius: 10.0d
+				respawn_ticks: 70
+				statists: [
+					"minecraft:zombie"
+					"minecraft:skeleton"
+					"minecraft:spider"
+					"minecraft:creeper"
+					"minecraft:husk"
+					"minecraft:stray"
+				]
+				type: "rathubaddon:survive_wave"
+			}]
+			x: 20.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["0000000000036201"]
+			icon: {
+				id: "minecraft:flint_and_steel"
+			}
+			id: "0000000000036301"
+			rewards: [{
+				id: "0000000000036303"
+				table_data: {
+					loot_size: 1
+					rewards: [
+						{
+							command: "/rathubaddon give @p rathub:talon"
+							id: "0000000000036304"
+							permission_level: 2
+							type: "command"
+						}
+						{
+							command: "/rathubaddon give @p rathub:fangs"
+							id: "0000000000036305"
+							permission_level: 2
+							type: "command"
+						}
+						{
+							command: "/rathubaddon give @p rathub:executioner"
+							id: "0000000000036306"
+							permission_level: 2
+							type: "command"
+						}
+					]
+				}
+				table_id: -1L
+				type: "choice"
+			}]
+			tasks: [{
+				id: "0000000000036302"
+				type: "checkmark"
+			}]
+			x: 22.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["000000000002016C"]
+			icon: {
+				id: "minecraft:fire_charge"
+			}
+			id: "0000000000037001"
+			rewards: [{
+				id: "0000000000037003"
+				type: "xp"
+				xp: 95
+			}]
+			tasks: [{
+				entity: "minecraft:magma_cube"
+				id: "0000000000037002"
+				type: "kill"
+				value: 200L
+			}]
+			x: 16.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["0000000000037001"]
+			icon: {
+				id: "minecraft:fire_charge"
+			}
+			id: "0000000000037101"
+			rewards: [{
+				id: "0000000000037103"
+				type: "xp"
+				xp: 135
+			}]
+			tasks: [{
+				entity: "minecraft:elder_guardian"
+				id: "0000000000037102"
+				type: "kill"
+				value: 5L
+			}]
+			x: 18.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["0000000000037101"]
+			icon: {
+				id: "minecraft:fire_charge"
+			}
+			id: "0000000000037201"
+			rewards: [{
+				id: "0000000000037203"
+				type: "xp"
+				xp: 155
+			}]
+			tasks: [{
+				boss: "minecraft:wither"
+				duration: 110
+				enemies: 14
+				heal_percent: 5.0d
+				id: "0000000000037202"
+				radius: 20.0d
+				respawn_ticks: 90
+				statists: [
+					"minecraft:zombie"
+					"minecraft:skeleton"
+					"minecraft:creeper"
+					"minecraft:pillager"
+					"minecraft:witch"
+					"minecraft:blaze"
+				]
+				type: "rathubaddon:survive_wave"
+			}]
+			x: 20.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["0000000000037201"]
+			icon: {
+				id: "minecraft:fire_charge"
+			}
+			id: "0000000000037301"
+			rewards: [{
+				id: "0000000000037303"
+				table_data: {
+					loot_size: 1
+					rewards: [
+						{
+							command: "/rathubaddon give @p rathub:cataclysm"
+							id: "0000000000037304"
+							permission_level: 2
+							type: "command"
+						}
+						{
+							command: "/rathubaddon give @p rathub:hellfire"
+							id: "0000000000037305"
+							permission_level: 2
+							type: "command"
+						}
+						{
+							command: "/rathubaddon give @p rathub:annihilator"
+							id: "0000000000037306"
+							permission_level: 2
+							type: "command"
+						}
+					]
+				}
+				table_id: -1L
+				type: "choice"
+			}]
+			tasks: [{
+				id: "0000000000037302"
+				type: "checkmark"
+			}]
+			x: 22.0d
+			y: 14.0d
+		}
+	]
+}

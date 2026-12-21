@@ -1,0 +1,756 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "twilight"
+	group: "0000000000020003"
+	icon: {
+		id: "twilightforest:magic_map"
+	}
+	id: "000000000002010F"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "twilightforest:twilight_portal"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "0000000000020110"
+			rewards: [
+				{
+					id: "000000000002047A"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "000000000002047B"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002047C"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0000000000020110"]
+			icon: {
+				id: "twilightforest:magic_map"
+			}
+			id: "0000000000020111"
+			rewards: [
+				{
+					id: "000000000002047D"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "000000000002047E"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002047F"
+				item: { count: 1, id: "twilightforest:magic_map" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0000000000020110"]
+			icon: {
+				id: "twilightforest:ironwood_ingot"
+			}
+			id: "0000000000020112"
+			rewards: [
+				{
+					id: "0000000000020480"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0000000000020481"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "0000000000020482"
+				item: { count: 1, id: "twilightforest:ironwood_ingot" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0000000000020112"]
+			icon: {
+				id: "twilightforest:steeleaf_ingot"
+			}
+			id: "0000000000020113"
+			rewards: [
+				{
+					id: "0000000000020483"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "0000000000020484"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "0000000000020485"
+				item: { count: 1, id: "twilightforest:steeleaf_ingot" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000020111"]
+			icon: {
+				id: "twilightforest:naga_trophy"
+			}
+			id: "0000000000020114"
+			rewards: [
+				{
+					id: "0000000000020486"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "0000000000020487"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0000000000020488"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "twilightforest:naga"
+				id: "0000000000020489"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000020114"]
+			icon: {
+				id: "twilightforest:lich_trophy"
+			}
+			id: "0000000000020115"
+			rewards: [
+				{
+					id: "000000000002048A"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "000000000002048B"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "000000000002048C"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "twilightforest:lich"
+				id: "000000000002048D"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000020115"]
+			icon: {
+				id: "twilightforest:maze_map"
+			}
+			id: "0000000000020116"
+			rewards: [
+				{
+					id: "000000000002048E"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "000000000002048F"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020490"
+				item: { count: 1, id: "twilightforest:maze_map" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0000000000020116"]
+			icon: {
+				id: "twilightforest:minoshroom_trophy"
+			}
+			id: "0000000000020117"
+			rewards: [
+				{
+					id: "0000000000020491"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "0000000000020492"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0000000000020493"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "twilightforest:minoshroom"
+				id: "0000000000020494"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0000000000020119"]
+			icon: {
+				id: "twilightforest:knight_phantom_trophy"
+			}
+			id: "0000000000020118"
+			rewards: [
+				{
+					id: "0000000000020495"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "0000000000020496"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0000000000020497"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "twilightforest:knight_phantom"
+				id: "0000000000020498"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["0000000000020117"]
+			icon: {
+				id: "twilightforest:hydra_trophy"
+			}
+			id: "0000000000020119"
+			rewards: [
+				{
+					id: "0000000000020499"
+					type: "xp"
+					xp: 180
+				}
+				{
+					id: "000000000002049A"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "000000000002049B"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "twilightforest:hydra"
+				id: "000000000002049C"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["0000000000020119"]
+			icon: {
+				id: "twilightforest:fiery_ingot"
+			}
+			id: "000000000002011A"
+			rewards: [
+				{
+					id: "000000000002049D"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "000000000002049E"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "000000000002049F"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000204A0"
+				item: { count: 1, id: "twilightforest:fiery_ingot" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["0000000000020117"]
+			icon: {
+				id: "twilightforest:alpha_yeti_trophy"
+			}
+			id: "000000000002011B"
+			rewards: [
+				{
+					id: "00000000000204A1"
+					type: "xp"
+					xp: 180
+				}
+				{
+					id: "00000000000204A2"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "00000000000204A3"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "twilightforest:alpha_yeti"
+				id: "00000000000204A4"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"0000000000020118"
+				"000000000002011B"
+			]
+			icon: {
+				id: "twilightforest:ur_ghast_trophy"
+			}
+			id: "000000000002011C"
+			rewards: [
+				{
+					id: "00000000000204A5"
+					type: "xp"
+					xp: 225
+				}
+				{
+					id: "00000000000204A6"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "00000000000204A7"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "00000000000204A8"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "twilightforest:ur_ghast"
+				id: "00000000000204A9"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"000000000002011C"
+				"000000000002011B"
+			]
+			icon: {
+				id: "twilightforest:snow_queen_trophy"
+			}
+			id: "000000000002011D"
+			rewards: [
+				{
+					id: "00000000000204AA"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "00000000000204AB"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "00000000000204AC"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "00000000000204AD"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "twilightforest:snow_queen"
+				id: "00000000000204AE"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["0000000000020110"]
+			icon: {
+				id: "twilightforest:magic_beans"
+			}
+			id: "000000000002011E"
+			rewards: [
+				{
+					id: "00000000000204AF"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "00000000000204B0"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000204B1"
+				item: { count: 1, id: "twilightforest:magic_beans" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0000000000020118"]
+			icon: {
+				id: "twilightforest:knightmetal_ingot"
+			}
+			id: "000000000002011F"
+			rewards: [
+				{
+					id: "00000000000204B2"
+					type: "xp"
+					xp: 130
+				}
+				{
+					count: 2
+					id: "00000000000204B3"
+					item: {
+						count: 1
+						id: "twilightforest:knightmetal_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "00000000000204B4"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "00000000000204B5"
+				item: { count: 1, id: "twilightforest:knightmetal_ingot" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["000000000002011A"]
+			icon: {
+				id: "twilightforest:fiery_chestplate"
+			}
+			id: "0000000000020120"
+			rewards: [
+				{
+					id: "00000000000204B6"
+					type: "xp"
+					xp: 180
+				}
+				{
+					count: 2
+					id: "00000000000204B7"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "00000000000204B8"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "00000000000204B9"
+					item: { count: 1, id: "twilightforest:fiery_helmet" }
+					type: "item"
+				}
+				{
+					id: "00000000000204BA"
+					item: { count: 1, id: "twilightforest:fiery_chestplate" }
+					type: "item"
+				}
+				{
+					id: "00000000000204BB"
+					item: { count: 1, id: "twilightforest:fiery_leggings" }
+					type: "item"
+				}
+				{
+					id: "00000000000204BC"
+					item: { count: 1, id: "twilightforest:fiery_boots" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["000000000002011B"]
+			icon: {
+				id: "twilightforest:arctic_fur"
+			}
+			id: "0000000000020121"
+			rewards: [
+				{
+					id: "00000000000204BD"
+					type: "xp"
+					xp: 120
+				}
+				{
+					count: 4
+					id: "00000000000204BE"
+					item: {
+						count: 1
+						id: "twilightforest:arctic_fur"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "00000000000204BF"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "00000000000204C0"
+				item: { count: 1, id: "twilightforest:arctic_fur" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["0000000000020121"]
+			icon: {
+				id: "twilightforest:arctic_chestplate"
+			}
+			id: "0000000000020122"
+			rewards: [
+				{
+					id: "00000000000204C1"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 2
+					id: "00000000000204C2"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "00000000000204C3"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "00000000000204C4"
+					item: { count: 1, id: "twilightforest:arctic_helmet" }
+					type: "item"
+				}
+				{
+					id: "00000000000204C5"
+					item: { count: 1, id: "twilightforest:arctic_chestplate" }
+					type: "item"
+				}
+				{
+					id: "00000000000204C6"
+					item: { count: 1, id: "twilightforest:arctic_leggings" }
+					type: "item"
+				}
+				{
+					id: "00000000000204C7"
+					item: { count: 1, id: "twilightforest:arctic_boots" }
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 14.0d
+		}
+	]
+}

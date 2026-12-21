@@ -1,0 +1,461 @@
+{
+	autofocus_id: "0000000000020006"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "start"
+	group: "0000000000020000"
+	icon: {
+		id: "minecraft:crafting_table"
+	}
+	id: "0000000000020005"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:crafting_table"
+			}
+			id: "0000000000020006"
+			rewards: [
+				{
+					id: "0000000000020191"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "0000000000020192"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020193"
+				item: { count: 1, id: "minecraft:crafting_table" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0000000000020006"]
+			icon: {
+				id: "minecraft:cobblestone"
+			}
+			id: "0000000000020007"
+			rewards: [
+				{
+					id: "0000000000020194"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "0000000000020195"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "0000000000020196"
+				item: { count: 1, id: "minecraft:cobblestone" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0000000000020007"]
+			icon: {
+				id: "minecraft:furnace"
+			}
+			id: "0000000000020008"
+			rewards: [
+				{
+					id: "0000000000020197"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "0000000000020198"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0000000000020199"
+					item: { count: 1, id: "minecraft:furnace" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "000000000002019A"
+					item: { count: 1, id: "minecraft:bread" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["000000000002000F"]
+			icon: {
+				id: "minecraft:iron_ingot"
+			}
+			id: "0000000000020009"
+			rewards: [
+				{
+					id: "000000000002019B"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "000000000002019C"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "000000000002019D"
+				item: { count: 1, id: "minecraft:iron_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000020009"]
+			icon: {
+				id: "minecraft:diamond"
+			}
+			id: "000000000002000A"
+			rewards: [
+				{
+					id: "000000000002019E"
+					type: "xp"
+					xp: 90
+				}
+				{
+					count: 4
+					id: "000000000002019F"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 3L
+				id: "00000000000201A0"
+				item: { count: 1, id: "minecraft:diamond" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000020011"]
+			icon: {
+				id: "minecraft:blaze_rod"
+			}
+			id: "000000000002000B"
+			rewards: [
+				{
+					id: "00000000000201A1"
+					type: "xp"
+					xp: 90
+				}
+				{
+					id: "00000000000201A2"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "00000000000201A3"
+				item: { count: 1, id: "minecraft:blaze_rod" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["000000000002000A"]
+			icon: {
+				id: "minecraft:ender_pearl"
+			}
+			id: "000000000002000C"
+			rewards: [
+				{
+					id: "00000000000201A4"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "00000000000201A5"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "00000000000201A6"
+				item: { count: 1, id: "minecraft:ender_pearl" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"0000000000020012"
+				"000000000002000C"
+			]
+			icon: {
+				id: "minecraft:ender_eye"
+			}
+			id: "000000000002000D"
+			rewards: [
+				{
+					id: "00000000000201A7"
+					type: "xp"
+					xp: 105
+				}
+				{
+					id: "00000000000201A8"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "00000000000201A9"
+				item: { count: 1, id: "minecraft:ender_eye" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["000000000002000D"]
+			icon: {
+				id: "minecraft:elytra"
+			}
+			id: "000000000002000E"
+			rewards: [
+				{
+					id: "00000000000201AA"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "00000000000201AB"
+					item: {
+						count: 1
+						id: "minecraft:elytra"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "00000000000201AC"
+					item: {
+						count: 1
+						id: "minecraft:dragon_breath"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "00000000000201AD"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "00000000000201AE"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				id: "00000000000201AF"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["0000000000020007"]
+			icon: {
+				id: "minecraft:stone_pickaxe"
+			}
+			id: "000000000002000F"
+			rewards: [
+				{
+					id: "00000000000201B0"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 4
+					id: "00000000000201B1"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "00000000000201B2"
+					item: { count: 1, id: "minecraft:stone_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "00000000000201B3"
+					item: { count: 1, id: "minecraft:stone_axe" }
+					type: "item"
+				}
+				{
+					id: "00000000000201B4"
+					item: { count: 1, id: "minecraft:stone_sword" }
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["000000000002000A"]
+			icon: {
+				id: "minecraft:enchanting_table"
+			}
+			id: "0000000000020010"
+			rewards: [
+				{
+					id: "00000000000201B5"
+					type: "xp"
+					xp: 90
+				}
+				{
+					count: 8
+					id: "00000000000201B6"
+					item: {
+						count: 1
+						id: "minecraft:lapis_lazuli"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000201B7"
+				item: { count: 1, id: "minecraft:enchanting_table" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["000000000002000A"]
+			icon: {
+				id: "minecraft:obsidian"
+			}
+			id: "0000000000020011"
+			rewards: [
+				{
+					id: "00000000000201B8"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "00000000000201B9"
+					item: {
+						count: 1
+						id: "minecraft:flint_and_steel"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 10L
+				id: "00000000000201BA"
+				item: { count: 1, id: "minecraft:obsidian" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["000000000002000B"]
+			icon: {
+				id: "minecraft:brewing_stand"
+			}
+			id: "0000000000020012"
+			rewards: [
+				{
+					id: "00000000000201BB"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 8
+					id: "00000000000201BC"
+					item: {
+						count: 1
+						id: "minecraft:glass_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "00000000000201BD"
+					item: { count: 1, id: "minecraft:brewing_stand" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "00000000000201BE"
+					item: { count: 1, id: "minecraft:nether_wart" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 8.0d
+		}
+	]
+}

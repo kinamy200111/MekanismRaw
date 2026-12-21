@@ -1,0 +1,751 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ae2"
+	group: "0000000000020001"
+	icon: {
+		id: "ae2:terminal"
+	}
+	id: "000000000002007E"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "ae2:certus_quartz_crystal"
+			}
+			id: "000000000002007F"
+			rewards: [
+				{
+					id: "00000000000202D3"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "00000000000202D4"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "00000000000202D5"
+				item: { count: 1, id: "ae2:certus_quartz_crystal" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["000000000002007F"]
+			icon: {
+				id: "ae2:charger"
+			}
+			id: "0000000000020080"
+			rewards: [
+				{
+					id: "00000000000202D6"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "00000000000202D7"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000202D8"
+				item: { count: 1, id: "ae2:charger" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0000000000020080"]
+			icon: {
+				id: "ae2:fluix_crystal"
+			}
+			id: "0000000000020081"
+			rewards: [
+				{
+					id: "00000000000202D9"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "00000000000202DA"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "00000000000202DB"
+				item: { count: 1, id: "ae2:fluix_crystal" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["000000000002007F"]
+			icon: {
+				id: "ae2:silicon"
+			}
+			id: "0000000000020082"
+			rewards: [
+				{
+					id: "00000000000202DC"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "00000000000202DD"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "00000000000202DE"
+				item: { count: 1, id: "ae2:silicon" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0000000000020082"]
+			icon: {
+				id: "ae2:inscriber"
+			}
+			id: "0000000000020083"
+			rewards: [
+				{
+					id: "00000000000202DF"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "00000000000202E0"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000202E1"
+				item: { count: 1, id: "ae2:inscriber" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000020083"]
+			icon: {
+				id: "ae2:logic_processor"
+			}
+			id: "0000000000020084"
+			rewards: [
+				{
+					id: "00000000000202E2"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "00000000000202E3"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "00000000000202E4"
+					item: { count: 1, id: "ae2:logic_processor" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "00000000000202E5"
+					item: { count: 1, id: "ae2:calculation_processor" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "00000000000202E6"
+					item: { count: 1, id: "ae2:engineering_processor" }
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000020081"]
+			icon: {
+				id: "ae2:controller"
+			}
+			id: "0000000000020085"
+			rewards: [
+				{
+					id: "00000000000202E7"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "00000000000202E8"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "00000000000202E9"
+					item: { count: 1, id: "ae2:controller" }
+					type: "item"
+				}
+				{
+					id: "00000000000202EA"
+					item: { count: 1, id: "ae2:energy_acceptor" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000020085"]
+			icon: {
+				id: "ae2:drive"
+			}
+			id: "0000000000020086"
+			rewards: [
+				{
+					id: "00000000000202EB"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "00000000000202EC"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000202ED"
+				item: { count: 1, id: "ae2:drive" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0000000000020086"]
+			icon: {
+				id: "ae2:item_storage_cell_1k"
+			}
+			id: "0000000000020087"
+			rewards: [
+				{
+					id: "00000000000202EE"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "00000000000202EF"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000202F0"
+				item: { count: 1, id: "ae2:item_storage_cell_1k" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["0000000000020086"]
+			icon: {
+				id: "ae2:terminal"
+			}
+			id: "0000000000020088"
+			rewards: [
+				{
+					id: "00000000000202F1"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "00000000000202F2"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000202F3"
+				item: { count: 1, id: "ae2:terminal" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0000000000020088"]
+			icon: {
+				id: "ae2:crafting_terminal"
+			}
+			id: "0000000000020089"
+			rewards: [
+				{
+					id: "00000000000202F4"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "00000000000202F5"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000202F6"
+				item: { count: 1, id: "ae2:crafting_terminal" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["0000000000020088"]
+			icon: {
+				id: "ae2:molecular_assembler"
+			}
+			id: "000000000002008A"
+			rewards: [
+				{
+					id: "00000000000202F7"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "00000000000202F8"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00000000000202F9"
+				item: { count: 1, id: "ae2:molecular_assembler" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"000000000002008A"
+				"0000000000020089"
+			]
+			icon: {
+				id: "ae2:pattern_provider"
+			}
+			id: "000000000002008B"
+			rewards: [
+				{
+					id: "00000000000202FA"
+					type: "xp"
+					xp: 105
+				}
+				{
+					id: "00000000000202FB"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "00000000000202FC"
+					item: { count: 1, id: "ae2:pattern_provider" }
+					type: "item"
+				}
+				{
+					id: "00000000000202FD"
+					item: { count: 1, id: "ae2:interface" }
+					type: "item"
+				}
+				{
+					id: "00000000000202FE"
+					item: { count: 1, id: "ae2:crafting_unit" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["0000000000020089"]
+			icon: {
+				id: "ae2:wireless_terminal"
+			}
+			id: "000000000002008C"
+			rewards: [
+				{
+					id: "00000000000202FF"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "0000000000020300"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020301"
+				item: { count: 1, id: "ae2:wireless_terminal" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["0000000000020087"]
+			icon: {
+				id: "ae2:item_storage_cell_64k"
+			}
+			id: "000000000002008D"
+			rewards: [
+				{
+					id: "0000000000020302"
+					type: "xp"
+					xp: 135
+				}
+				{
+					id: "0000000000020303"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0000000000020304"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020305"
+				item: { count: 1, id: "ae2:item_storage_cell_64k" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["0000000000020087"]
+			icon: {
+				id: "ae2:fluid_storage_cell_1k"
+			}
+			id: "000000000002008E"
+			rewards: [
+				{
+					id: "0000000000020306"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "0000000000020307"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020308"
+				item: { count: 1, id: "ae2:fluid_storage_cell_1k" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["0000000000020085"]
+			icon: {
+				id: "ae2:import_bus"
+			}
+			id: "000000000002008F"
+			rewards: [
+				{
+					id: "0000000000020309"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "000000000002030A"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002030B"
+				item: { count: 1, id: "ae2:import_bus" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0000000000020085"]
+			icon: {
+				id: "ae2:export_bus"
+			}
+			id: "0000000000020090"
+			rewards: [
+				{
+					id: "000000000002030C"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "000000000002030D"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002030E"
+				item: { count: 1, id: "ae2:export_bus" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["000000000002008F"]
+			icon: {
+				id: "ae2:annihilation_plane"
+			}
+			id: "0000000000020091"
+			rewards: [
+				{
+					id: "000000000002030F"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "0000000000020310"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020311"
+				item: { count: 1, id: "ae2:annihilation_plane" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["0000000000020090"]
+			icon: {
+				id: "ae2:formation_plane"
+			}
+			id: "0000000000020092"
+			rewards: [
+				{
+					id: "0000000000020312"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "0000000000020313"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020314"
+				item: { count: 1, id: "ae2:formation_plane" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["0000000000020089"]
+			icon: {
+				id: "ae2:pattern_encoding_terminal"
+			}
+			id: "0000000000020093"
+			rewards: [
+				{
+					id: "0000000000020315"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0000000000020316"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0000000000020317"
+				item: { count: 1, id: "ae2:pattern_encoding_terminal" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"000000000002008C"
+				"0000000000020089"
+			]
+			icon: {
+				id: "ae2:wireless_crafting_terminal"
+			}
+			id: "0000000000020094"
+			rewards: [
+				{
+					id: "0000000000020318"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "0000000000020319"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "000000000002031A"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002031B"
+				item: { count: 1, id: "ae2:wireless_crafting_terminal" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["0000000000020094"]
+			icon: {
+				id: "ae2:quantum_ring"
+			}
+			id: "0000000000020095"
+			rewards: [
+				{
+					id: "000000000002031C"
+					type: "xp"
+					xp: 140
+				}
+				{
+					id: "000000000002031D"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "000000000002031E"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "000000000002031F"
+				item: { count: 1, id: "ae2:quantum_ring" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 14.0d
+		}
+	]
+}
